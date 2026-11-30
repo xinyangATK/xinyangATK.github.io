@@ -1,6 +1,39 @@
 ---
 ---
 
+@article{Huang2026blade,
+  title={Bayesian Language Decision: Looking Back and Planning Ahead},
+  author={Huang*, Haicheng and Lin*, Lang and Liu*, Xinyang and Wang, Yanbo and Chen, Tianyu and An, Ruyi and Zhou, Mingyuan},
+  journal={ArXiv 2611.35411},
+  year={2026},
+  preview={blade.png},
+  abstract={System I decision models select among candidate actions directly, whereas System II models allocate additional inference-time computation to deliberative planning. Pairing the two lets a fast actor pursue long-horizon plans without invoking the planner at every step. Between planner calls, however, each decision must weigh what recent interactions reveal against where the plan points. We treat this trade-off as Bayesian inference over actions, with the past forming a prior and the planned future serving as evidence. Scoring this evidence directly would require knowing where each action leads. Under a simple factorization, Bayes' rule instead recasts it as how much the planned future raises or lowers each action's probability under the actor itself. We introduce Bayesian Language Decision (BLaDe), a training-free framework that queries one frozen actor under three contexts (the observation alone, with recent history, and with the planner's target) and combines the answers through a single weight w that sets how far the plan may override the past. Across three System I models and four interactive benchmarks, BLaDe improves success over the actor alone in every actor-environment pair, raising average success from 14.76% to 40.38% at w=2 and cutting environment actions on ALFWorld household tasks by up to 52.5%, all without updating the actor.},
+  arxiv={2611.35411},
+  selected={true},
+}
+
+@article{Lin2026s1arenamm,
+  title={S1Arena-MM: Which Multimodal Decisions Can Be Left to System 1?},
+  author={Lin*, Lang and Chen*, Tianyu and Gu*, Yi and Zhao*, Yang and Song*, Xinran and Liu*, Xinyang and Cheng, Jianpeng and Zhou, Mingyuan},
+  journal={ArXiv 2611.29773},
+  year={2026},
+  preview={s1arena-mm.png},
+  abstract={Perception systems often make discrete decisions: flag a hateful meme, predict whether a pedestrian will cross, detect a spoofed voice, or select the next move in a game. System-1 models, such as OneJev and Jev-Omni, read the media and return probabilities over the options in a single forward pass, while multimodal large language models (MLLMs) generate text. Which multimodal decisions can System-1 models handle, and where do MLLMs perform better? We introduce S1Arena-MM, a benchmark that gives every model the same decision requests and scores the probabilities it returns. It contains 51,060 questions across 94 tasks with image, video, and audio input, drawn from 94 public datasets and three program-generated ones. It also includes 102 closed-loop game environments that a model plays from screenshots; in real-time mode, the game continues while the model decides. We evaluate 33 open models: 12 System-1 models and 21 MLLMs read at the answer token. On static decisions, the best System-1 model leads the best MLLM by 4.9 percentage points on images and is within one point of it on video and audio. Post-training for decisions mainly improves the probabilities: on video, a System-1 model has a lower Brier score than the MLLM that it is post-trained from in 10 of 12 pairs. With up to 2,048 thought tokens per question, the most accurate MLLMs pass the best System-1 models only slightly, and thinking raises the Brier score of most MLLMs. Closed loops separate the models: three System-1 models built on a 27B MLLM reach 22.0--33.3% progression in BALROG, and no other model exceeds 9.7% with thinking off. In real-time GameWorld, latencies of up to 1.1 s per decision cause no measurable loss of progress for System-1 models.},
+  arxiv={2611.29773},
+  code={https://github.com/zhaoyang02/S1Arena-MM},
+}
+
+@article{Wang2026loopseek,
+  title={LoopSeek: Decoupling System One Search from System Two Answering for Long Video Understanding},
+  author={Wang*, Chengzhong and Lin*, Lang and Liu, Xinyang and Yin, Yueqin and Zhou, Mingyuan and An, Shengwei},
+  journal={ArXiv 2611.28635},
+  year={2026},
+  preview={loopseek.png},
+  abstract={Long video question answering requires finding relevant evidence before reasoning over it. With a limited frame budget, single-pass frame selection can miss critical evidence, while adaptive search often relies on repeated text generation to decide where to look. We introduce LoopSeek, a framework that decouples evidence search from answer generation through a division of labor between a non-thinking System I and a generative System II. Our key insight is that search can be expressed as a sequence of small, typed decisions, allowing System I to find the evidence that System II needs. Four System I role agents navigate a tree of video windows and coordinate through probability outputs to select frames, assess evidence, and revise the search without generating text. To align search with System II, System I learns from annotated evidence on questions that System II answers correctly only from that evidence, and the verifier's evidence estimates steer the search without calling System II, which stays frozen and answers once from the selected frames. On five long-video benchmarks, with a frozen Qwen3-VL-8B reading 32 frames, LoopSeek improves average accuracy from 53.5 to 63.9 over the uniform baseline and takes 32--80% less GPU time per question than agentic methods.},
+  arxiv={2611.28635},
+  website={https://aronwang02.github.io/LoopSeek/},
+}
+
 @article{Chen2026system1arena,
   title={System1-Arena: Which Decisions Can Be Left to System 1?},
   author={Chen*, Tianyu and Liu*, Xinyang and An, Ruyi and Wang, Zhendong and Zhou, Mingyuan},

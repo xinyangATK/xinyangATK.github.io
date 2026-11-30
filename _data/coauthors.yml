@@ -5,6 +5,8 @@
     url: https://yifeiwang77.com
   - firstname: ["Zhendong", "Z"]
     url: https://zhendong-wang.github.io
+  - firstname: ["Chengzhong"]
+    url: https://aronwang02.github.io
 
 "Chen":
   - firstname: ["Bo", "B"]
@@ -79,6 +81,12 @@
 "Lin":
   - firstname: ["Guang"]
     url: https://www.math.purdue.edu/~lin491/
+  - firstname: ["Lang"]
+    url: https://swindblowing.github.io
+
+"Huang":
+  - firstname: ["Haicheng"]
+    url: https://xiaofeixiang233.github.io/haichenghuang.github.io/
 
 "Hu":
   - firstname: ["Zheyuan"]

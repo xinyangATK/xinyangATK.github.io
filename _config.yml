@@ -47,7 +47,7 @@ rss_icon: true
 # -----------------------------------------------------------------------------
 
 navbar_fixed: true
-footer_fixed: true
+footer_fixed: false
 
 # Dimensions
 max_width: 900px
@@ -162,8 +162,7 @@ collections:
   news:
     defaults:
       layout: post
-    output: true
-    permalink: /news/:path/
+    output: false
   projects:
     output: true
     permalink: /projects/:path/

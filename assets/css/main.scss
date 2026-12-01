@@ -6,10 +6,20 @@
 // Dimensions
 $max-content-width: {{ site.max_width }};
 
+@font-face {
+  font-family: "Ma Shan Zheng";
+  src: url("{{ '/assets/fonts/ma-shan-zheng/name.ttf' | relative_url }}") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+5218, U+6615, U+6D0B;
+}
+
 @import
   "variables",
   "themes",
   "layout",
   "base",
-  "distill"
+  "distill",
+  "profile-refinements"
 ;

@@ -1,34 +1,71 @@
 ---
 layout: default
 ---
-<!-- _layouts/cv.html -->
-        <div class="post">
-          <header class="post-header">
-            <h1 class="post-title">{{ page.title }} {% if page.cv_pdf %}<a href="{{ page.cv_pdf | prepend: 'assets/pdf/' | relative_url}}" target="_blank" rel="noopener noreferrer" class="float-right"><i class="fas fa-file-pdf" style="font-size: 60px;"></i></a>{% endif %}</h1>
-            <p class="post-description">{{ page.description }}</p>
-          </header>
+<div class="post cv-page">
+  <header class="post-header cv-header">
+    <div>
+      <h1 class="post-title">{{ page.title }}</h1>
+      <p class="post-description">{{ page.description }}</p>
+    </div>
+    {% if page.cv_pdf %}
+    <a class="cv-download" href="{{ page.cv_pdf | prepend: '/assets/pdf/' | relative_url }}" download><i class="far fa-file-pdf" aria-hidden="true"></i> Download PDF</a>
+    {% endif %}
+  </header>
 
-          <article>
-            <div class="cv">
-              {% for entry in site.data.cv %}
-                <div class="card mt-3 p-3">
-                  <h3 class="card-title font-weight-medium" style="color: #970791">{{ entry.title }}</h3>
-                  <div>
-                  {% if entry.type == "list" %}
-                    {% include cv/list.html %}
-                  {% elsif entry.type == "map" %}
-                    {% include cv/map.html %}
-                  {% elsif entry.type == "nested_list" %}
-                    {% include cv/nested_list.html %}
-                  {% elsif entry.type == "time_table" %}
-                   {% include cv/time_table.html %}
+  <article class="cv">
+    {% for entry in site.data.cv %}
+    <section class="cv-section" aria-labelledby="cv-{{ entry.title | slugify }}">
+      <h2 id="cv-{{ entry.title | slugify }}">{{ entry.title }}</h2>
+      <div class="cv-section-content">
+        {% case entry.type %}
+        {% when 'map' %}
+        <dl class="cv-facts">
+          {% for item in entry.contents %}
+          <div><dt>{{ item.name }}</dt><dd>{{ item.value }}</dd></div>
+          {% endfor %}
+        </dl>
+        {% when 'time_table' %}
+        <ol class="cv-timeline">
+          {% for item in entry.contents %}
+          <li class="cv-entry">
+            {% if item.year %}<div class="cv-date">{{ item.year }}</div>{% endif %}
+            <div class="cv-entry-body{% if item.logo %} cv-entry-with-logo{% endif %}">
+              {% if item.logo %}
+              <img class="cv-entry-logo" src="{{ item.logo | relative_url }}" alt="{{ item.logo_alt | escape }}" width="48" height="48" loading="lazy" decoding="async">
+              {% endif %}
+              <div class="cv-entry-copy">
+                {% if item.title %}<h3>{{ item.title }}</h3>{% endif %}
+                {% if item.institution %}<p class="cv-institution">{{ item.institution }}</p>{% endif %}
+                {% if item.description %}
+                  {% if item.description.first %}
+                  <ul class="cv-entry-details">{% for detail in item.description %}<li>{{ detail }}</li>{% endfor %}</ul>
                   {% else %}
-                    {{ entry.contents }}
+                  <p class="cv-entry-description">{{ item.description }}</p>
                   {% endif %}
-                  </div>
-                </div>
-              {% endfor %}
+                {% endif %}
+                {% if item.items %}
+                <ul class="cv-entry-details">{% for detail in item.items %}<li>{{ detail }}</li>{% endfor %}</ul>
+                {% endif %}
               </div>
-          </article>
-
+            </div>
+          </li>
+          {% endfor %}
+        </ol>
+        {% when 'nested_list' %}
+        <div class="cv-topics">
+          {% for item in entry.contents %}
+          <div><h3>{{ item.title }}</h3>
+            {% if item.items %}<ul>{% for detail in item.items %}<li>{{ detail }}</li>{% endfor %}</ul>{% endif %}
+          </div>
+          {% endfor %}
         </div>
+        {% when 'list' %}
+        <ul class="cv-list">{% for item in entry.contents %}<li>{{ item }}</li>{% endfor %}</ul>
+        {% else %}
+        {{ entry.contents }}
+        {% endcase %}
+      </div>
+    </section>
+    {% endfor %}
+  </article>
+</div>

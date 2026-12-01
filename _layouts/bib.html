@@ -62,10 +62,10 @@
             {%- if forloop.last and author_array_limit == author_array_size -%}and&nbsp;{%- endif -%}
           {%- endif -%}
           {%- if author_is_self -%}
-            <em><strong style="color: #B509AC;">{{author.first}} {{author.last}}</strong></em>
+            <em><strong class="self-author">{{author.first}} {{author.last}}</strong></em>
           {%- else -%}
             {%- if coauthor_url -%}
-              <a href="{{coauthor_url}}" style="color: black;">{{author.first}} {{author.last}}</a>
+              <a href="{{coauthor_url}}">{{author.first}} {{author.last}}</a>
             {%- else -%}
               {{author.first}} {{author.last}}
             {%- endif -%}
@@ -134,14 +134,14 @@
         <div class="periodical">
           {{ periodical | strip }}
         </div>
-        <div class="periodical">
+        <div class="periodical publication-note">
           {{ entry.note | strip }}
         </div>
 
           <!-- Links/Buttons -->
           <div class="links">
           {%- if entry.abstract %}
-            <a class="abstract btn btn-sm z-depth-0" role="button">ABSTRACT</a>
+            <a class="abstract btn btn-sm z-depth-0" role="button">Abstract</a>
           {%- endif %}
           {%- if entry.arxiv %}
             <a href="http://arxiv.org/abs/{{ entry.arxiv }}" class="btn btn-sm z-depth-0" role="button">PDF</a>
@@ -190,7 +190,8 @@
             <a href="{{ entry.website }}" class="btn btn-sm z-depth-0" role="button">Website</a>
           {%- endif %}
           </div>
-          {% if site.badges %}
+          {% assign badge_identifier = entry.doi | default: entry.altmetric | default: entry.dimensions | default: entry.pmid %}
+          {% if site.badges and badge_identifier %}
           <div class="badges">
           {%- if site.badges.altmetric_badge or entry.altmetric %}
             <span class="altmetric-embed" {% if entry.doi %}data-doi="{{ entry.doi }}"{% else %}data-altmetric-id="{{ entry.altmetric }}"{% endif %} data-hide-no-mentions="true" data-hide-less-than="15" data-badge-type="2" data-badge-popover="right"></span>

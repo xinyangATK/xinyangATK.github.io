@@ -9,35 +9,43 @@
       value: Chinese(native), English
 
 - title: Research Interests
-  type: nested_list
+  type: list
   contents:
-    - title: <strong>Generative Modeling</strong> (Theory and Application)
-      items: 
-        - <b>Scalable and Powerful Generative Models</b>
-        - <b>2D & 3D Generation</b>
-    - title: Others
-      items:
-        - <b>Alignment of Large Foundation Models (LLMs, VLMs)</b>
-        - <b>Multimodal Learning</b>
-        - Graph Representation Learning
-        - Any interesting machine learning theory that can contribute to solving real-world problems
+    - My research aims to address real-world problems by building generative AI systems capable of understanding, generating, and reasoning across diverse modalities. Through the <strong>co-design of algorithms and end-to-end workflows</strong>, I develop frameworks that advance model capabilities and translate them into practical solutions across a range of applications.
+    - My current research spans generative modeling, LLM post-training, and methods inspired by interpretable statistical perspectives.
 
 - title: Education
   type: time_table
   contents:
     - title: Ph.D. in Statistics and Data Sciences
       institution: The University of Texas at Austin, Austin, United States
-      year: 2025 - 
+      logo: /assets/img/logos/ut-austin.png
+      logo_alt: The University of Texas at Austin
+      year: 2025 – Present
       description:
         - Advised by <strong><a href="https://mingyuanzhou.github.io/">Prof. Mingyuan Zhou</a></strong>
     - title: M.S. in Information and Telecommunication Engineering
       institution: Xidian University, Xi'an, China
+      logo: /assets/img/logos/xidian.jpg
+      logo_alt: Xidian University
       year: 2021 - 2024
       description:
         - Advised by <strong><a href="https://web.xidian.edu.cn/bchen/">Prof. Bo Chen</a></strong> 
     - title: B.S. in Electronic Information Engineering
       institution: Xidian University, Xi'an, China
+      logo: /assets/img/logos/xidian.jpg
+      logo_alt: Xidian University
       year: 2017 - 2021
+
+- title: Experience
+  type: time_table
+  contents:
+    - title: Research Intern
+      institution: Microsoft AI · MAI Superintelligence
+      logo: /assets/img/logos/microsoft_ai_logo.png.jpeg
+      logo_alt: MAI Superintelligence
+      year: Jun 2026 – Present
+      description: Redmond, WA
 
 # and <a href="https://mingyuanzhou.github.io">Prof. Mingyuan Zhou</a> 
 
@@ -96,5 +104,4 @@
 - title: Hobbies
   type: list
   contents:
-    - Go(weiqi), Basketball, Hiking and Philosophy. 
-    
+    - Go(weiqi), Basketball, Hiking and Philosophy.

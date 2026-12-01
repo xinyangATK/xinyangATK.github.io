@@ -30,12 +30,15 @@ social: false
 <section class="profile-biography" markdown="1" aria-labelledby="bio">
 ## Bio
 Howdy! I am a PhD student at The University of Texas at Austin <img class="bio-ut-logo" src="{{ '/assets/img/ut-logo.png' | relative_url }}" alt="Texas" width="65" height="21">, advised by **[Prof. Mingyuan Zhou](https://mingyuanzhou.github.io)**. I received my M.S. degree from Xidian University in 2024, advised by **[Prof. Bo Chen](https://web.xidian.edu.cn/bchen/)**. Previously, I obtained my B.S. degree from Xidian University in 2021.
+
 </section>
 
 <div class="profile-research" markdown="1">
-My research aims to address real-world problems by building generative AI systems capable of understanding, generating, and reasoning across diverse modalities. Through the **co-design of algorithms and end-to-end workflows**, I develop frameworks that advance model capabilities and translate them into practical solutions across a range of applications.
-
-My current research spans generative modeling, LLM post-training, and methods inspired by interpretable statistical perspectives.
+My research aims to address real-world problems by building generative AI systems capable of understanding, generating, and reasoning across diverse modalities. Through the **co-design of algorithms and end-to-end workflows**, I develop frameworks that advance model capabilities and translate them into practical solutions across a range of applications. My current research spans generative modeling, LLM post-training, and methods inspired by interpretable statistical perspectives.
 
 If you share similar research interests, feel free to reach out by email or [WeChat]({{ '/assets/img/wechat.jpg' | relative_url }}).
 </div>
+
+<aside class="profile-opportunities" aria-label="Research internship opportunities">
+  <p><strong>I’m actively looking for <span>2027 Summer Research Internship</span> opportunities!</strong> If you are interested, please feel free to reach out via <a href="mailto:xinyangatk@gmail.com">email</a>. You can download my CV <a href="{{ '/assets/pdf/Xinyang-Liu-CV.pdf' | relative_url }}" download>here</a>.</p>
+</aside>

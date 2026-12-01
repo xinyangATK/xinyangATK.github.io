@@ -22,6 +22,7 @@ social: false
     <nav class="profile-links" aria-label="Academic and social profiles">
       <a class="profile-icon" href="https://scholar.google.com.hk/citations?user=0cB5kC0AAAAJ&hl=zh-CN" aria-label="Google Scholar" title="Google Scholar"><i class="ai ai-google-scholar" aria-hidden="true"></i></a>
       <a class="profile-icon" href="https://github.com/xinyangATK" aria-label="GitHub" title="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+      <a class="profile-icon" href="https://www.linkedin.com/in/xinyang-liu-8a00b7220/" aria-label="LinkedIn" title="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
       <a class="profile-icon" href="https://x.com/XinyangATK" aria-label="X" title="X"><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.64 7.584H.47l8.6-9.835L0 1.154h7.594l5.243 6.932 6.064-6.933Zm-1.29 19.46h2.039L6.487 3.24H4.3l13.31 17.373Z"/></svg></a>
     </nav>
   </div>

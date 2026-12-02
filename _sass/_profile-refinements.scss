@@ -3,7 +3,7 @@
   --global-bg-color: #fff7f0;
   --global-text-color: #282320;
   --global-text-color-light: #72655d;
-  --global-theme-color: #65507f;
+  --global-theme-color: #7850a3;
   --global-hover-color: #a84908;
   --global-divider-color: #e8cbb6;
   --profile-orange: #bf5700;
@@ -17,8 +17,8 @@ body > .container.mt-5 { margin-top: 1.75rem !important; }
 a { text-underline-offset: 3px; }
 a:focus-visible, summary:focus-visible { outline: 2px solid var(--global-theme-color); outline-offset: 4px; }
 .navbar { box-shadow: none; border-top: 0; border-bottom: 1px solid #e8dfd8; background-color: var(--global-bg-color); opacity: 1; }
-.navbar.navbar-light .navbar-nav .nav-item .nav-link { font-size: .875rem; font-weight: 400; padding-inline: 13px; }
-.navbar.navbar-light .navbar-nav .nav-item.active > .nav-link { color: var(--global-theme-color); }
+.navbar.navbar-light .navbar-nav .nav-item .nav-link { font-family: var(--profile-heading-font); font-size: .875rem; font-weight: 700; letter-spacing: -.015em; padding-inline: 13px; }
+.navbar.navbar-light .navbar-nav .nav-item.active > .nav-link { color: var(--global-theme-color); font-weight: 700; }
 .post-title, .profile-name, .about-copy h2, .about-section h2, .navbar-brand { font-family: var(--profile-heading-font); }
 .post-title { font-size: 2rem; font-weight: 600; letter-spacing: -.04em; }
 .post-description { font-size: .875rem; }

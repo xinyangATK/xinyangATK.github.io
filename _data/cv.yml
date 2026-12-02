@@ -19,7 +19,8 @@
   contents:
     - title: Ph.D. in Statistics and Data Sciences
       institution: The University of Texas at Austin, Austin, United States
-      logo: /assets/img/logos/ut-austin.png
+      logo: /assets/img/logos/ut-austin-seal.png
+      logo_layout: seal
       logo_alt: The University of Texas at Austin
       year: 2025 – Present
       description:
@@ -27,6 +28,7 @@
     - title: M.S. in Information and Telecommunication Engineering
       institution: Xidian University, Xi'an, China
       logo: /assets/img/logos/xidian.jpg
+      logo_layout: seal
       logo_alt: Xidian University
       year: 2021 - 2024
       description:
@@ -34,11 +36,13 @@
     - title: B.S. in Electronic Information Engineering
       institution: Xidian University, Xi'an, China
       logo: /assets/img/logos/xidian.jpg
+      logo_layout: seal
       logo_alt: Xidian University
       year: 2017 - 2021
 
 - title: Experience
   type: time_table
+  layout: stacked
   contents:
     - title: Research Intern
       institution: Microsoft AI · MAI Superintelligence

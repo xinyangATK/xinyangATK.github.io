@@ -18,7 +18,8 @@
   type: time_table
   contents:
     - title: Ph.D. in Statistics and Data Sciences
-      institution: The University of Texas at Austin, Austin, United States
+      institution: The University of Texas at Austin
+      location: Austin, United States
       logo: /assets/img/logos/ut-austin-seal.png
       logo_layout: seal
       logo_alt: The University of Texas at Austin
@@ -26,7 +27,8 @@
       description:
         - Advised by <strong><a href="https://mingyuanzhou.github.io/">Prof. Mingyuan Zhou</a></strong>
     - title: M.S. in Information and Telecommunication Engineering
-      institution: Xidian University, Xi'an, China
+      institution: Xidian University
+      location: Xi'an, China
       logo: /assets/img/logos/xidian.jpg
       logo_layout: seal
       logo_alt: Xidian University
@@ -34,7 +36,8 @@
       description:
         - Advised by <strong><a href="https://web.xidian.edu.cn/bchen/">Prof. Bo Chen</a></strong> 
     - title: B.S. in Electronic Information Engineering
-      institution: Xidian University, Xi'an, China
+      institution: Xidian University
+      location: Xi'an, China
       logo: /assets/img/logos/xidian.jpg
       logo_layout: seal
       logo_alt: Xidian University
@@ -49,7 +52,7 @@
       logo: /assets/img/logos/microsoft_ai_logo.png.jpeg
       logo_alt: MAI Superintelligence
       year: Jun 2026 – Present
-      description: Redmond, WA
+      location: Redmond, WA
 
 # and <a href="https://mingyuanzhou.github.io">Prof. Mingyuan Zhou</a> 
 

@@ -28,7 +28,12 @@ layout: default
         <ol class="cv-timeline">
           {% for item in entry.contents %}
           <li class="cv-entry">
-            {% if item.year %}<div class="cv-date">{{ item.year }}</div>{% endif %}
+            {% if item.year or item.location %}
+            <div class="cv-entry-meta">
+              {% if item.year %}<div class="cv-date">{{ item.year }}</div>{% endif %}
+              {% if item.location %}<div class="cv-location">{{ item.location }}</div>{% endif %}
+            </div>
+            {% endif %}
             <div class="cv-entry-body{% if item.logo %} cv-entry-with-logo{% endif %}{% if item.logo_layout == 'seal' %} cv-entry-with-seal{% endif %}">
               {% if item.logo %}
               <img class="cv-entry-logo" src="{{ item.logo | relative_url }}" alt="{{ item.logo_alt | escape }}" width="{% if item.logo_layout == 'seal' %}80{% else %}48{% endif %}" height="{% if item.logo_layout == 'seal' %}80{% else %}48{% endif %}" loading="lazy" decoding="async">

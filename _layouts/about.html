@@ -7,7 +7,7 @@ layout: default
       {% if page.profile.image %}
       <div class="profile">
         {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
-        {% include figure.html path=profile_image_path class="img-fluid rounded" alt="Xinyang Liu at a soccer stadium" %}
+        {% include figure.html path=profile_image_path class="img-fluid rounded" alt="Xinyang Liu at AT&T Stadium" caption=page.profile.image_caption %}
       </div>
       {% endif %}
       <div class="about-copy">{{ content }}</div>

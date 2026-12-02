@@ -5,8 +5,9 @@ permalink: /
 description: Xinyang Liu, PhD student in Statistics and Data Sciences at UT Austin. Research in generative modeling, LLM post-training, and interpretable statistical perspectives.
 profile:
   align: left
-  image: prof_pic.jpg
+  image: prof_pic-soft-light.jpg
   image_circular: false
+  image_caption: AT&amp;T Stadium, Dallas, Texas
 news: true
 selected_papers: true
 social: false

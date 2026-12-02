@@ -27,7 +27,8 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--global-theme-c
 .about-copy { display: contents; }
 .about-page .profile { grid-column: 1; grid-row: 1; width: 100%; margin: 0; }
 .about-page .profile figure { margin: 0; }
-.about-page .profile img { height: auto; border-radius: 3px !important; box-shadow: none; }
+.about-page .profile img { display: block; height: auto; border-radius: 4px !important; box-shadow: 0 2px 5px rgba(48,34,24,.14), 0 10px 24px -8px rgba(48,34,24,.28); }
+.about-page .profile .caption { margin: 10px 0 0; padding: 0; color: var(--global-text-color); text-align: left; font-size: .8125rem; font-weight: 400; line-height: 1.4; white-space: nowrap; }
 .bio-ut-logo { display: inline-block; width: 65px; height: auto; margin: 0 3px; vertical-align: middle; }
 .profile-summary { grid-column: 2; grid-row: 1; align-self: center; justify-self: center; max-width: 100%; text-align: center; }
 .profile-biography { grid-column: 1 / -1; grid-row: 2; margin-top: 18px; }
@@ -154,13 +155,15 @@ footer.sticky-bottom { margin-top: 29px !important; padding-top: 15px; border-to
 @media (max-width: 575px) {
   body > .container.mt-5 { margin-top: 1.25rem !important; }
   .about-intro { grid-template-columns: minmax(0,1fr) 100px; column-gap: 18px; }
-  .about-page .profile { grid-column: 2; grid-row: 1; width: 100%; margin: 0; }
+  .about-page .profile, .about-page .profile figure { display: contents; }
+  .about-page .profile picture { grid-column: 2; grid-row: 1; align-self: start; }
+  .about-page .profile .caption { grid-column: 1 / -1; grid-row: 2; justify-self: end; margin-top: 8px; font-size: .75rem; }
   .profile-summary { display: contents; }
   .profile-identity { grid-column: 1; grid-row: 1; align-self: start; text-align: left; }
-  .profile-contact { grid-column: 1 / -1; grid-row: 2; justify-items: start; text-align: left; margin-top: 10px; margin-bottom: 15px; }
-  .profile-biography { grid-column: 1 / -1; grid-row: 3; margin-top: 0; }
-  .profile-research { grid-column: 1 / -1; grid-row: 4; margin-top: 12px; }
-  .profile-opportunities { grid-row: 5; padding: 11px 13px; }
+  .profile-contact { grid-column: 1 / -1; grid-row: 3; justify-items: start; text-align: left; margin-top: 10px; margin-bottom: 15px; }
+  .profile-biography { grid-column: 1 / -1; grid-row: 4; margin-top: 0; }
+  .profile-research { grid-column: 1 / -1; grid-row: 5; margin-top: 12px; }
+  .profile-opportunities { grid-row: 6; padding: 11px 13px; }
   .about-copy .profile-name { flex-direction: column; align-items: flex-start; gap: 5px; font-size: 2rem; }
   .profile-name [lang="zh"] { font-size: 1.1875rem; }
   .about-copy .profile-role, .about-copy .profile-university { font-size: .9375rem; }

@@ -1,0 +1,2978 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="520pt" height="400pt" viewBox="0 0 520 400" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>Hazard design ablation, Figure 4a</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Hazard design ablation, Figure 4a</dc:title>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 400 
+L 520 400 
+L 520 0 
+L 0 0 
+L 0 400 
+z
+" style="fill: none"/>
+  </g>
+  <g id="patch_2">
+   <path d="M 6.24 360.201613 
+L 513.76 360.201613 
+Q 520 360.201613 520 355.401613 
+L 520 311.824194 
+Q 520 307.024194 513.76 307.024194 
+L 6.24 307.024194 
+Q 0 307.024194 0 311.824194 
+L 0 355.401613 
+Q 0 360.201613 6.24 360.201613 
+z
+" style="fill: #d7bd8e; opacity: 0.18"/>
+  </g>
+  <g id="patch_3">
+   <path d="M 2 297.528226 
+L 222 297.528226 
+L 222 53.165323 
+L 2 53.165323 
+z
+" style="fill: #faf6ec; opacity: 0.3"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_4">
+    <path d="M 232 364 
+L 517 364 
+L 517 50 
+L 232 50 
+L 232 364 
+z
+" style="fill: none"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 322.764331 364 
+L 322.764331 50 
+" clip-path="url(#p6caeb54361)" style="fill: none; stroke-dasharray: 1.4,3.5; stroke-dashoffset: 0; stroke: #cdc8ba; stroke-width: 0.7"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 359.070064 364 
+L 359.070064 50 
+" clip-path="url(#p6caeb54361)" style="fill: none; stroke: #a6ad9b; stroke-width: 1.1; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 395.375796 364 
+L 395.375796 50 
+" clip-path="url(#p6caeb54361)" style="fill: none; stroke-dasharray: 1.4,3.5; stroke-dashoffset: 0; stroke: #cdc8ba; stroke-width: 0.7"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 431.681529 364 
+L 431.681529 50 
+" clip-path="url(#p6caeb54361)" style="fill: none; stroke-dasharray: 1.4,3.5; stroke-dashoffset: 0; stroke: #cdc8ba; stroke-width: 0.7"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_5"/>
+     <g id="text_1">
+      <!-- −2 -->
+      <g style="fill: #4f6051" transform="translate(312.244253 392.46875) scale(0.17 -0.17)">
+       <defs>
+        <path id="interBlog-400-182" d="M 3584 2600 
+L 3584 2062 
+L 656 2062 
+L 656 2600 
+L 3584 2600 
+z
+" transform="scale(0.015625)"/>
+        <path id="interBlog-400-104" d="M 481 0 
+L 481 428 
+L 2028 2106 
+Q 2288 2388 2459 2600 
+Q 2631 2813 2718 3005 
+Q 2806 3197 2806 3413 
+Q 2806 3656 2690 3834 
+Q 2575 4013 2378 4108 
+Q 2181 4203 1931 4203 
+Q 1666 4203 1470 4095 
+Q 1275 3988 1169 3792 
+Q 1063 3597 1063 3334 
+L 494 3334 
+Q 494 3747 684 4059 
+Q 875 4372 1203 4545 
+Q 1531 4719 1947 4719 
+Q 2363 4719 2683 4545 
+Q 3003 4372 3186 4078 
+Q 3369 3784 3369 3419 
+Q 3369 3166 3278 2927 
+Q 3188 2688 2959 2384 
+Q 2731 2081 2319 1644 
+L 1300 559 
+L 1300 522 
+L 3447 522 
+L 3447 0 
+L 481 0 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#interBlog-400-182"/>
+       <use xlink:href="#interBlog-400-104" transform="translate(62.78125 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_6"/>
+     <g id="text_2">
+      <!-- 0 -->
+      <g style="fill: #4f6051" transform="translate(353.707095 392.46875) scale(0.17 -0.17)">
+       <defs>
+        <path id="interBlog-400-102" d="M 2019 -63 
+Q 1500 -63 1134 218 
+Q 769 500 575 1033 
+Q 381 1566 381 2325 
+Q 381 3081 576 3615 
+Q 772 4150 1137 4434 
+Q 1503 4719 2019 4719 
+Q 2534 4719 2901 4434 
+Q 3269 4150 3462 3615 
+Q 3656 3081 3656 2325 
+Q 3656 1569 3464 1034 
+Q 3272 500 2906 218 
+Q 2541 -63 2019 -63 
+z
+M 2019 456 
+Q 2359 456 2596 678 
+Q 2834 900 2959 1317 
+Q 3084 1734 3084 2325 
+Q 3084 2919 2959 3339 
+Q 2834 3759 2596 3981 
+Q 2359 4203 2019 4203 
+Q 1678 4203 1440 3979 
+Q 1203 3756 1078 3337 
+Q 953 2919 953 2325 
+Q 953 1734 1078 1317 
+Q 1203 900 1440 678 
+Q 1678 456 2019 456 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#interBlog-400-102"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_7"/>
+     <g id="text_3">
+      <!-- +2 -->
+      <g style="fill: #4f6051" transform="translate(384.855718 392.46875) scale(0.17 -0.17)">
+       <defs>
+        <path id="interBlog-400-181" d="M 1853 797 
+L 1853 3815 
+L 2381 3815 
+L 2381 797 
+L 1853 797 
+z
+M 609 2059 
+L 609 2556 
+L 3625 2556 
+L 3625 2059 
+L 609 2059 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#interBlog-400-181"/>
+       <use xlink:href="#interBlog-400-104" transform="translate(62.78125 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_8"/>
+     <g id="text_4">
+      <!-- +4 -->
+      <g style="fill: #4f6051" transform="translate(420.567779 392.46875) scale(0.17 -0.17)">
+       <defs>
+        <path id="interBlog-400-106" d="M 375 947 
+L 375 1431 
+L 2413 4656 
+L 2772 4656 
+L 2772 3913 
+L 2531 3913 
+L 1009 1506 
+L 1009 1469 
+L 3766 1469 
+L 3766 947 
+L 375 947 
+z
+M 2566 0 
+L 2566 1091 
+L 2569 1319 
+L 2569 4656 
+L 3134 4656 
+L 3134 0 
+L 2566 0 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#interBlog-400-181"/>
+       <use xlink:href="#interBlog-400-106" transform="translate(66.15625 0)"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2"/>
+   <g id="line2d_9">
+    <path d="M 359.070064 67.725806 
+L 315.503185 67.725806 
+" clip-path="url(#p6caeb54361)" style="fill: none; stroke: #245b43; stroke-opacity: 0.85; stroke-width: 2.6; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 359.070064 93.048387 
+L 347.270701 93.048387 
+" clip-path="url(#p6caeb54361)" style="fill: none; stroke: #975934; stroke-opacity: 0.85; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 359.070064 131.032258 
+L 387.207006 131.032258 
+" clip-path="url(#p6caeb54361)" style="fill: none; stroke: #245b43; stroke-opacity: 0.85; stroke-width: 2.6; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 359.070064 156.354839 
+L 363.426752 156.354839 
+" clip-path="url(#p6caeb54361)" style="fill: none; stroke: #975934; stroke-opacity: 0.85; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 359.070064 194.33871 
+L 414.436306 194.33871 
+" clip-path="url(#p6caeb54361)" style="fill: none; stroke: #245b43; stroke-opacity: 0.85; stroke-width: 2.6; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_14">
+    <path d="M 359.070064 219.66129 
+L 367.783439 219.66129 
+" clip-path="url(#p6caeb54361)" style="fill: none; stroke: #975934; stroke-opacity: 0.85; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_15">
+    <path d="M 359.070064 257.645161 
+L 416.796178 257.645161 
+" clip-path="url(#p6caeb54361)" style="fill: none; stroke: #245b43; stroke-opacity: 0.85; stroke-width: 2.6; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_16">
+    <path d="M 359.070064 282.967742 
+L 367.238854 282.967742 
+" clip-path="url(#p6caeb54361)" style="fill: none; stroke: #975934; stroke-opacity: 0.85; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_17">
+    <path d="M 359.070064 320.951613 
+L 442.210191 320.951613 
+" clip-path="url(#p6caeb54361)" style="fill: none; stroke: #245b43; stroke-opacity: 0.85; stroke-width: 2.6; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_18">
+    <path d="M 359.070064 346.274194 
+L 372.321656 346.274194 
+" clip-path="url(#p6caeb54361)" style="fill: none; stroke: #975934; stroke-opacity: 0.85; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_19">
+    <path d="M 315.503185 67.725806 
+" clip-path="url(#p6caeb54361)" style="fill: none; stroke: #1f77b4; stroke-width: 1.5; stroke-linecap: square"/>
+    <defs>
+     <path id="m9afdac0f88" d="M 0 5 
+C 1.326016 5 2.597899 4.473168 3.535534 3.535534 
+C 4.473168 2.597899 5 1.326016 5 0 
+C 5 -1.326016 4.473168 -2.597899 3.535534 -3.535534 
+C 2.597899 -4.473168 1.326016 -5 0 -5 
+C -1.326016 -5 -2.597899 -4.473168 -3.535534 -3.535534 
+C -4.473168 -2.597899 -5 -1.326016 -5 0 
+C -5 1.326016 -4.473168 2.597899 -3.535534 3.535534 
+C -2.597899 4.473168 -1.326016 5 0 5 
+z
+" style="stroke: #245b43; stroke-width: 1.7"/>
+    </defs>
+    <g clip-path="url(#p6caeb54361)">
+     <use xlink:href="#m9afdac0f88" x="315.503185" y="67.725806" style="fill: #245b43; stroke: #245b43; stroke-width: 1.7"/>
+    </g>
+   </g>
+   <g id="line2d_20">
+    <path d="M 347.270701 93.048387 
+" clip-path="url(#p6caeb54361)" style="fill: none; stroke: #ff7f0e; stroke-width: 1.5; stroke-linecap: square"/>
+    <defs>
+     <path id="m696761f077" d="M 0 5 
+C 1.326016 5 2.597899 4.473168 3.535534 3.535534 
+C 4.473168 2.597899 5 1.326016 5 0 
+C 5 -1.326016 4.473168 -2.597899 3.535534 -3.535534 
+C 2.597899 -4.473168 1.326016 -5 0 -5 
+C -1.326016 -5 -2.597899 -4.473168 -3.535534 -3.535534 
+C -4.473168 -2.597899 -5 -1.326016 -5 0 
+C -5 1.326016 -4.473168 2.597899 -3.535534 3.535534 
+C -2.597899 4.473168 -1.326016 5 0 5 
+z
+" style="stroke: #975934; stroke-width: 1.7"/>
+    </defs>
+    <g clip-path="url(#p6caeb54361)">
+     <use xlink:href="#m696761f077" x="347.270701" y="93.048387" style="fill: #faf9f2; stroke: #975934; stroke-width: 1.7"/>
+    </g>
+   </g>
+   <g id="line2d_21">
+    <path d="M 387.207006 131.032258 
+" clip-path="url(#p6caeb54361)" style="fill: none; stroke: #2ca02c; stroke-width: 1.5; stroke-linecap: square"/>
+    <g clip-path="url(#p6caeb54361)">
+     <use xlink:href="#m9afdac0f88" x="387.207006" y="131.032258" style="fill: #245b43; stroke: #245b43; stroke-width: 1.7"/>
+    </g>
+   </g>
+   <g id="line2d_22">
+    <path d="M 363.426752 156.354839 
+" clip-path="url(#p6caeb54361)" style="fill: none; stroke: #d62728; stroke-width: 1.5; stroke-linecap: square"/>
+    <g clip-path="url(#p6caeb54361)">
+     <use xlink:href="#m696761f077" x="363.426752" y="156.354839" style="fill: #faf9f2; stroke: #975934; stroke-width: 1.7"/>
+    </g>
+   </g>
+   <g id="line2d_23">
+    <path d="M 414.436306 194.33871 
+" clip-path="url(#p6caeb54361)" style="fill: none; stroke: #9467bd; stroke-width: 1.5; stroke-linecap: square"/>
+    <g clip-path="url(#p6caeb54361)">
+     <use xlink:href="#m9afdac0f88" x="414.436306" y="194.33871" style="fill: #245b43; stroke: #245b43; stroke-width: 1.7"/>
+    </g>
+   </g>
+   <g id="line2d_24">
+    <path d="M 367.783439 219.66129 
+" clip-path="url(#p6caeb54361)" style="fill: none; stroke: #8c564b; stroke-width: 1.5; stroke-linecap: square"/>
+    <g clip-path="url(#p6caeb54361)">
+     <use xlink:href="#m696761f077" x="367.783439" y="219.66129" style="fill: #faf9f2; stroke: #975934; stroke-width: 1.7"/>
+    </g>
+   </g>
+   <g id="line2d_25">
+    <path d="M 416.796178 257.645161 
+" clip-path="url(#p6caeb54361)" style="fill: none; stroke: #e377c2; stroke-width: 1.5; stroke-linecap: square"/>
+    <g clip-path="url(#p6caeb54361)">
+     <use xlink:href="#m9afdac0f88" x="416.796178" y="257.645161" style="fill: #245b43; stroke: #245b43; stroke-width: 1.7"/>
+    </g>
+   </g>
+   <g id="line2d_26">
+    <path d="M 367.238854 282.967742 
+" clip-path="url(#p6caeb54361)" style="fill: none; stroke: #7f7f7f; stroke-width: 1.5; stroke-linecap: square"/>
+    <g clip-path="url(#p6caeb54361)">
+     <use xlink:href="#m696761f077" x="367.238854" y="282.967742" style="fill: #faf9f2; stroke: #975934; stroke-width: 1.7"/>
+    </g>
+   </g>
+   <g id="line2d_27">
+    <path d="M 442.210191 320.951613 
+" clip-path="url(#p6caeb54361)" style="fill: none; stroke: #bcbd22; stroke-width: 1.5; stroke-linecap: square"/>
+    <g clip-path="url(#p6caeb54361)">
+     <use xlink:href="#m9afdac0f88" x="442.210191" y="320.951613" style="fill: #245b43; stroke: #245b43; stroke-width: 1.7"/>
+    </g>
+   </g>
+   <g id="line2d_28">
+    <path d="M 372.321656 346.274194 
+" clip-path="url(#p6caeb54361)" style="fill: none; stroke: #17becf; stroke-width: 1.5; stroke-linecap: square"/>
+    <g clip-path="url(#p6caeb54361)">
+     <use xlink:href="#m696761f077" x="372.321656" y="346.274194" style="fill: #faf9f2; stroke: #975934; stroke-width: 1.7"/>
+    </g>
+   </g>
+   <g id="text_5">
+    <!-- −2.40 -->
+    <g style="fill: #245b43" transform="translate(259.460841 74.385306) scale(0.19 -0.19)">
+     <defs>
+      <path id="sourceserif4Blog-400-10d" d="M 3226 1907 
+L 198 1907 
+L 198 2298 
+L 3226 2298 
+L 3226 1907 
+z
+" transform="scale(0.015625)"/>
+      <path id="sourceserif4Blog-400-89" d="M 352 0 
+L 352 454 
+Q 614 685 860 921 
+Q 1107 1158 1338 1382 
+Q 1677 1722 1894 2006 
+Q 2112 2291 2217 2553 
+Q 2323 2816 2323 3066 
+Q 2323 3456 2099 3686 
+Q 1875 3917 1485 3917 
+Q 1325 3917 1168 3894 
+Q 1011 3872 858 3821 
+L 1203 4026 
+L 1062 3488 
+Q 1024 3334 966 3228 
+Q 909 3123 832 3072 
+Q 755 3021 646 3021 
+Q 493 3021 413 3101 
+Q 333 3181 294 3270 
+Q 346 3565 531 3779 
+Q 717 3994 1005 4109 
+Q 1293 4224 1645 4224 
+Q 2054 4224 2348 4096 
+Q 2643 3968 2800 3718 
+Q 2957 3469 2957 3117 
+Q 2957 2829 2835 2563 
+Q 2714 2298 2435 1987 
+Q 2157 1677 1677 1254 
+Q 1542 1139 1385 1014 
+Q 1229 890 1059 762 
+Q 890 634 717 506 
+L 800 710 
+L 800 550 
+L 3104 550 
+L 3104 0 
+L 352 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="sourceserif4Blog-400-9b" d="M 966 -77 
+Q 774 -77 643 57 
+Q 512 192 512 378 
+Q 512 570 643 704 
+Q 774 838 966 838 
+Q 1158 838 1292 704 
+Q 1427 570 1427 378 
+Q 1427 192 1292 57 
+Q 1158 -77 966 -77 
+z
+" transform="scale(0.015625)"/>
+      <path id="sourceserif4Blog-400-8b" d="M 1997 -96 
+L 1997 1152 
+L 2016 1248 
+L 2016 3616 
+L 1850 3616 
+L 2099 3738 
+L 1312 2470 
+L 435 1338 
+L 506 1587 
+L 506 1414 
+L 3277 1414 
+L 3277 973 
+L 147 973 
+L 147 1357 
+L 2150 4186 
+L 2598 4186 
+L 2598 -96 
+L 1997 -96 
+z
+" transform="scale(0.015625)"/>
+      <path id="sourceserif4Blog-400-87" d="M 1702 -77 
+Q 1286 -77 956 150 
+Q 627 378 441 851 
+Q 256 1325 256 2054 
+Q 256 2790 441 3270 
+Q 627 3750 956 3987 
+Q 1286 4224 1702 4224 
+Q 2118 4224 2441 3993 
+Q 2765 3763 2953 3289 
+Q 3142 2816 3142 2080 
+Q 3142 1350 2953 870 
+Q 2765 390 2441 156 
+Q 2118 -77 1702 -77 
+z
+M 1702 237 
+Q 1901 237 2048 342 
+Q 2195 448 2294 669 
+Q 2394 890 2445 1235 
+Q 2496 1581 2496 2067 
+Q 2496 2554 2445 2902 
+Q 2394 3251 2294 3475 
+Q 2195 3699 2048 3804 
+Q 1901 3910 1702 3910 
+Q 1504 3910 1350 3804 
+Q 1197 3699 1097 3478 
+Q 998 3258 947 2909 
+Q 896 2560 896 2067 
+Q 896 1581 947 1235 
+Q 998 890 1097 669 
+Q 1197 448 1350 342 
+Q 1504 237 1702 237 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#sourceserif4Blog-400-10d"/>
+     <use xlink:href="#sourceserif4Blog-400-89" transform="translate(53.40625 0)"/>
+     <use xlink:href="#sourceserif4Blog-400-9b" transform="translate(106.3125 0)"/>
+     <use xlink:href="#sourceserif4Blog-400-8b" transform="translate(136.515625 0)"/>
+     <use xlink:href="#sourceserif4Blog-400-87" transform="translate(189.421875 0)"/>
+    </g>
+   </g>
+   <g id="text_6">
+    <!-- −0.65 -->
+    <g style="fill: #975934" transform="translate(291.228357 99.707887) scale(0.19 -0.19)">
+     <defs>
+      <path id="sourceserif4Blog-400-8d" d="M 1715 -77 
+Q 1292 -77 962 115 
+Q 633 307 444 700 
+Q 256 1094 256 1683 
+Q 256 2163 428 2595 
+Q 601 3027 934 3369 
+Q 1267 3712 1750 3936 
+Q 2233 4160 2854 4224 
+L 2918 3974 
+Q 2368 3853 1980 3635 
+Q 1593 3418 1350 3120 
+Q 1107 2822 995 2457 
+Q 883 2093 883 1670 
+Q 883 1152 988 838 
+Q 1094 525 1283 381 
+Q 1472 237 1708 237 
+Q 1964 237 2143 358 
+Q 2323 480 2422 707 
+Q 2521 934 2521 1248 
+Q 2521 1683 2306 1904 
+Q 2092 2125 1728 2125 
+Q 1478 2125 1244 2045 
+Q 1011 1965 812 1760 
+L 716 1990 
+L 838 1965 
+Q 1036 2253 1308 2403 
+Q 1580 2554 1939 2554 
+Q 2304 2554 2569 2394 
+Q 2835 2234 2979 1949 
+Q 3123 1664 3123 1280 
+Q 3123 973 3011 723 
+Q 2899 474 2703 294 
+Q 2508 115 2255 19 
+Q 2003 -77 1715 -77 
+z
+" transform="scale(0.015625)"/>
+      <path id="sourceserif4Blog-400-8c" d="M 1542 -77 
+Q 1004 -77 681 147 
+Q 358 371 262 768 
+Q 300 883 386 956 
+Q 473 1030 608 1030 
+Q 761 1030 857 940 
+Q 953 851 1017 595 
+L 1132 134 
+L 838 358 
+Q 1011 294 1180 268 
+Q 1350 243 1516 243 
+Q 1830 243 2047 361 
+Q 2265 480 2377 694 
+Q 2489 909 2489 1210 
+Q 2489 1517 2380 1728 
+Q 2272 1939 2060 2044 
+Q 1849 2150 1548 2150 
+Q 1324 2150 1161 2128 
+Q 998 2106 851 2054 
+L 608 2157 
+L 748 4147 
+L 2982 4147 
+L 2982 3603 
+L 870 3603 
+L 1088 3917 
+L 979 2272 
+L 876 2304 
+Q 1043 2426 1247 2486 
+Q 1452 2547 1696 2547 
+Q 2124 2547 2444 2400 
+Q 2764 2253 2940 1965 
+Q 3116 1677 3116 1261 
+Q 3116 851 2918 550 
+Q 2720 250 2361 86 
+Q 2003 -77 1542 -77 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#sourceserif4Blog-400-10d"/>
+     <use xlink:href="#sourceserif4Blog-400-87" transform="translate(53.40625 0)"/>
+     <use xlink:href="#sourceserif4Blog-400-9b" transform="translate(106.3125 0)"/>
+     <use xlink:href="#sourceserif4Blog-400-8d" transform="translate(136.515625 0)"/>
+     <use xlink:href="#sourceserif4Blog-400-8c" transform="translate(189.421875 0)"/>
+    </g>
+   </g>
+   <g id="text_7">
+    <!-- +1.55 -->
+    <g style="fill: #245b43" transform="translate(397.207006 137.691758) scale(0.19 -0.19)">
+     <defs>
+      <path id="sourceserif4Blog-400-10c" d="M 1504 493 
+L 1504 3699 
+L 1920 3699 
+L 1920 493 
+L 1504 493 
+z
+M 3226 1907 
+L 198 1907 
+L 198 2298 
+L 3226 2298 
+L 3226 1907 
+z
+" transform="scale(0.015625)"/>
+      <path id="sourceserif4Blog-400-88" d="M 538 0 
+L 538 320 
+L 1530 397 
+L 1939 397 
+L 2912 320 
+L 2912 0 
+L 538 0 
+z
+M 1421 0 
+Q 1421 282 1424 560 
+Q 1427 838 1427 1116 
+Q 1427 1395 1427 1677 
+L 1427 3597 
+L 570 3488 
+L 570 3808 
+L 1882 4173 
+L 2054 4141 
+L 2042 2758 
+L 2042 1677 
+Q 2042 1395 2045 1116 
+Q 2048 838 2048 560 
+Q 2048 282 2054 0 
+L 1421 0 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#sourceserif4Blog-400-10c"/>
+     <use xlink:href="#sourceserif4Blog-400-88" transform="translate(53.40625 0)"/>
+     <use xlink:href="#sourceserif4Blog-400-9b" transform="translate(106.3125 0)"/>
+     <use xlink:href="#sourceserif4Blog-400-8c" transform="translate(136.515625 0)"/>
+     <use xlink:href="#sourceserif4Blog-400-8c" transform="translate(189.421875 0)"/>
+    </g>
+   </g>
+   <g id="text_8">
+    <!-- +0.24 -->
+    <g style="fill: #975934" transform="translate(373.426752 163.014339) scale(0.19 -0.19)">
+     <use xlink:href="#sourceserif4Blog-400-10c"/>
+     <use xlink:href="#sourceserif4Blog-400-87" transform="translate(53.40625 0)"/>
+     <use xlink:href="#sourceserif4Blog-400-9b" transform="translate(106.3125 0)"/>
+     <use xlink:href="#sourceserif4Blog-400-89" transform="translate(136.515625 0)"/>
+     <use xlink:href="#sourceserif4Blog-400-8b" transform="translate(189.421875 0)"/>
+    </g>
+   </g>
+   <g id="text_9">
+    <!-- +3.05 -->
+    <g style="fill: #245b43" transform="translate(424.436306 200.99821) scale(0.19 -0.19)">
+     <defs>
+      <path id="sourceserif4Blog-400-8a" d="M 1574 -77 
+Q 1056 -77 717 137 
+Q 378 352 288 787 
+Q 326 890 409 960 
+Q 493 1030 627 1030 
+Q 794 1030 880 931 
+Q 966 832 1030 582 
+L 1146 109 
+L 864 314 
+Q 1005 269 1168 249 
+Q 1331 230 1523 230 
+Q 1850 230 2064 342 
+Q 2278 454 2387 659 
+Q 2496 864 2496 1139 
+Q 2496 1408 2381 1600 
+Q 2266 1792 2035 1894 
+Q 1805 1997 1453 1997 
+L 1158 1997 
+L 1158 2336 
+L 1402 2336 
+Q 1734 2336 1952 2438 
+Q 2170 2541 2275 2729 
+Q 2381 2918 2381 3174 
+Q 2381 3411 2288 3574 
+Q 2195 3738 2006 3827 
+Q 1818 3917 1530 3917 
+Q 1370 3917 1226 3897 
+Q 1082 3878 934 3846 
+L 1242 4026 
+L 1126 3578 
+Q 1069 3354 985 3258 
+Q 902 3162 736 3162 
+Q 602 3162 522 3232 
+Q 442 3302 416 3411 
+Q 474 3674 646 3856 
+Q 819 4038 1081 4131 
+Q 1344 4224 1670 4224 
+Q 2061 4224 2361 4102 
+Q 2662 3981 2835 3760 
+Q 3008 3539 3008 3238 
+Q 3008 2944 2857 2717 
+Q 2707 2490 2444 2349 
+Q 2182 2208 1830 2157 
+L 1830 2176 
+Q 2246 2144 2531 2019 
+Q 2816 1894 2963 1673 
+Q 3110 1453 3110 1126 
+Q 3110 794 2928 522 
+Q 2746 250 2400 86 
+Q 2054 -77 1574 -77 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#sourceserif4Blog-400-10c"/>
+     <use xlink:href="#sourceserif4Blog-400-8a" transform="translate(53.40625 0)"/>
+     <use xlink:href="#sourceserif4Blog-400-9b" transform="translate(106.3125 0)"/>
+     <use xlink:href="#sourceserif4Blog-400-87" transform="translate(136.515625 0)"/>
+     <use xlink:href="#sourceserif4Blog-400-8c" transform="translate(189.421875 0)"/>
+    </g>
+   </g>
+   <g id="text_10">
+    <!-- +0.48 -->
+    <g style="fill: #975934" transform="translate(377.783439 226.32079) scale(0.19 -0.19)">
+     <defs>
+      <path id="sourceserif4Blog-400-8f" d="M 1690 -77 
+Q 1268 -77 951 38 
+Q 634 154 458 387 
+Q 282 621 282 954 
+Q 282 1222 407 1424 
+Q 532 1626 762 1776 
+Q 992 1926 1319 2035 
+L 1415 2163 
+L 1664 2048 
+Q 1383 1888 1200 1737 
+Q 1018 1587 931 1408 
+Q 845 1229 845 998 
+Q 845 768 954 595 
+Q 1063 422 1258 329 
+Q 1453 237 1716 237 
+Q 2093 237 2317 438 
+Q 2541 640 2541 973 
+Q 2541 1178 2445 1331 
+Q 2349 1485 2122 1629 
+Q 1895 1773 1498 1946 
+Q 1165 2093 931 2269 
+Q 698 2445 573 2662 
+Q 448 2880 448 3155 
+Q 448 3475 608 3715 
+Q 768 3955 1056 4089 
+Q 1344 4224 1728 4224 
+Q 2119 4224 2391 4099 
+Q 2663 3974 2803 3750 
+Q 2944 3526 2944 3232 
+Q 2944 3034 2845 2848 
+Q 2746 2662 2547 2505 
+Q 2349 2349 2042 2221 
+L 1965 2106 
+L 1754 2214 
+Q 2087 2458 2247 2694 
+Q 2407 2931 2407 3213 
+Q 2407 3411 2330 3571 
+Q 2253 3731 2099 3820 
+Q 1946 3910 1716 3910 
+Q 1504 3910 1338 3830 
+Q 1172 3750 1082 3603 
+Q 992 3456 992 3251 
+Q 992 3072 1069 2918 
+Q 1146 2765 1351 2617 
+Q 1556 2470 1927 2304 
+Q 2292 2144 2557 1974 
+Q 2823 1805 2967 1581 
+Q 3111 1357 3111 1030 
+Q 3111 704 2931 451 
+Q 2752 198 2432 60 
+Q 2112 -77 1690 -77 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#sourceserif4Blog-400-10c"/>
+     <use xlink:href="#sourceserif4Blog-400-87" transform="translate(53.40625 0)"/>
+     <use xlink:href="#sourceserif4Blog-400-9b" transform="translate(106.3125 0)"/>
+     <use xlink:href="#sourceserif4Blog-400-8b" transform="translate(136.515625 0)"/>
+     <use xlink:href="#sourceserif4Blog-400-8f" transform="translate(189.421875 0)"/>
+    </g>
+   </g>
+   <g id="text_11">
+    <!-- +3.18 -->
+    <g style="fill: #245b43" transform="translate(426.796178 264.304661) scale(0.19 -0.19)">
+     <use xlink:href="#sourceserif4Blog-400-10c"/>
+     <use xlink:href="#sourceserif4Blog-400-8a" transform="translate(53.40625 0)"/>
+     <use xlink:href="#sourceserif4Blog-400-9b" transform="translate(106.3125 0)"/>
+     <use xlink:href="#sourceserif4Blog-400-88" transform="translate(136.515625 0)"/>
+     <use xlink:href="#sourceserif4Blog-400-8f" transform="translate(189.421875 0)"/>
+    </g>
+   </g>
+   <g id="text_12">
+    <!-- +0.45 -->
+    <g style="fill: #975934" transform="translate(377.238854 289.627242) scale(0.19 -0.19)">
+     <use xlink:href="#sourceserif4Blog-400-10c"/>
+     <use xlink:href="#sourceserif4Blog-400-87" transform="translate(53.40625 0)"/>
+     <use xlink:href="#sourceserif4Blog-400-9b" transform="translate(106.3125 0)"/>
+     <use xlink:href="#sourceserif4Blog-400-8b" transform="translate(136.515625 0)"/>
+     <use xlink:href="#sourceserif4Blog-400-8c" transform="translate(189.421875 0)"/>
+    </g>
+   </g>
+   <g id="text_13">
+    <!-- +4.58 -->
+    <g style="fill: #245b43" transform="translate(452.210191 327.611113) scale(0.19 -0.19)">
+     <defs>
+      <path id="sourceserif4Blog-600-10c" d="M 1504 480 
+L 1504 3674 
+L 2010 3674 
+L 2010 480 
+L 1504 480 
+z
+M 3290 1843 
+L 224 1843 
+L 224 2323 
+L 3290 2323 
+L 3290 1843 
+z
+" transform="scale(0.015625)"/>
+      <path id="sourceserif4Blog-600-8b" d="M 1939 -83 
+L 1939 1114 
+L 1952 1235 
+L 1952 3507 
+L 1767 3507 
+L 2048 3648 
+L 1299 2419 
+L 455 1331 
+L 544 1664 
+L 544 1446 
+L 3379 1446 
+L 3379 890 
+L 147 890 
+L 147 1363 
+L 2093 4141 
+L 2720 4141 
+L 2720 -83 
+L 1939 -83 
+z
+" transform="scale(0.015625)"/>
+      <path id="sourceserif4Blog-600-9b" d="M 979 -77 
+Q 762 -77 611 73 
+Q 461 224 461 442 
+Q 461 659 611 812 
+Q 762 966 979 966 
+Q 1203 966 1356 812 
+Q 1510 659 1510 442 
+Q 1510 224 1356 73 
+Q 1203 -77 979 -77 
+z
+" transform="scale(0.015625)"/>
+      <path id="sourceserif4Blog-600-8c" d="M 1600 -83 
+Q 1018 -83 682 160 
+Q 346 403 269 845 
+Q 314 973 410 1053 
+Q 506 1133 653 1133 
+Q 832 1133 941 1027 
+Q 1050 922 1101 653 
+L 1190 128 
+L 902 358 
+Q 1056 307 1200 281 
+Q 1344 256 1498 256 
+Q 1779 256 1984 371 
+Q 2189 486 2294 691 
+Q 2400 896 2400 1178 
+Q 2400 1472 2301 1677 
+Q 2202 1882 2003 1984 
+Q 1805 2086 1530 2086 
+Q 1325 2086 1174 2064 
+Q 1024 2042 883 1997 
+L 627 2118 
+L 768 4102 
+L 3110 4102 
+L 3110 3437 
+L 883 3437 
+L 1139 3878 
+L 1030 2227 
+L 934 2278 
+Q 1101 2400 1312 2461 
+Q 1523 2522 1766 2522 
+Q 2227 2522 2563 2374 
+Q 2899 2227 3078 1942 
+Q 3258 1658 3258 1242 
+Q 3258 832 3053 534 
+Q 2848 237 2473 77 
+Q 2099 -83 1600 -83 
+z
+" transform="scale(0.015625)"/>
+      <path id="sourceserif4Blog-600-8f" d="M 1708 -83 
+Q 1254 -83 927 35 
+Q 601 154 428 381 
+Q 256 608 256 915 
+Q 256 1178 380 1376 
+Q 505 1574 745 1718 
+Q 985 1862 1337 1952 
+L 1427 2093 
+L 1676 1978 
+Q 1446 1818 1289 1670 
+Q 1132 1523 1058 1350 
+Q 985 1178 985 966 
+Q 985 749 1081 589 
+Q 1177 429 1350 345 
+Q 1523 262 1760 262 
+Q 2105 262 2300 444 
+Q 2496 627 2496 922 
+Q 2496 1120 2396 1267 
+Q 2297 1414 2073 1555 
+Q 1849 1696 1459 1862 
+Q 1132 2010 895 2182 
+Q 659 2355 531 2579 
+Q 403 2803 403 3085 
+Q 403 3411 579 3660 
+Q 755 3910 1068 4048 
+Q 1382 4186 1798 4186 
+Q 2214 4186 2502 4064 
+Q 2790 3942 2943 3724 
+Q 3097 3507 3097 3232 
+Q 3097 3027 2991 2848 
+Q 2886 2669 2675 2528 
+Q 2464 2387 2137 2278 
+L 2054 2138 
+L 1849 2259 
+Q 2124 2502 2258 2723 
+Q 2393 2944 2393 3206 
+Q 2393 3392 2322 3539 
+Q 2252 3686 2114 3766 
+Q 1977 3846 1772 3846 
+Q 1587 3846 1439 3772 
+Q 1292 3699 1212 3571 
+Q 1132 3443 1132 3258 
+Q 1132 3085 1209 2941 
+Q 1286 2797 1491 2656 
+Q 1696 2515 2060 2355 
+Q 2432 2195 2700 2016 
+Q 2969 1837 3113 1606 
+Q 3257 1376 3257 1056 
+Q 3257 717 3071 457 
+Q 2886 198 2540 57 
+Q 2195 -83 1708 -83 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#sourceserif4Blog-600-10c"/>
+     <use xlink:href="#sourceserif4Blog-600-8b" transform="translate(54.796875 0)"/>
+     <use xlink:href="#sourceserif4Blog-600-9b" transform="translate(109.5 0)"/>
+     <use xlink:href="#sourceserif4Blog-600-8c" transform="translate(140.203125 0)"/>
+     <use xlink:href="#sourceserif4Blog-600-8f" transform="translate(194.90625 0)"/>
+    </g>
+   </g>
+   <g id="text_14">
+    <!-- +0.73 -->
+    <g style="fill: #975934" transform="translate(382.321656 352.933694) scale(0.19 -0.19)">
+     <defs>
+      <path id="sourceserif4Blog-600-87" d="M 1760 -83 
+Q 1331 -83 982 141 
+Q 634 365 432 835 
+Q 230 1306 230 2035 
+Q 230 2771 432 3244 
+Q 634 3718 982 3952 
+Q 1331 4186 1760 4186 
+Q 2189 4186 2534 3958 
+Q 2880 3731 3085 3264 
+Q 3290 2797 3290 2061 
+Q 3290 1331 3085 854 
+Q 2880 378 2534 147 
+Q 2189 -83 1760 -83 
+z
+M 1760 262 
+Q 1933 262 2061 358 
+Q 2189 454 2275 662 
+Q 2362 870 2406 1212 
+Q 2451 1555 2451 2048 
+Q 2451 2541 2406 2883 
+Q 2362 3226 2275 3437 
+Q 2189 3648 2061 3744 
+Q 1933 3840 1760 3840 
+Q 1587 3840 1452 3744 
+Q 1318 3648 1232 3440 
+Q 1146 3232 1104 2889 
+Q 1062 2547 1062 2048 
+Q 1062 1555 1104 1212 
+Q 1146 870 1232 662 
+Q 1318 454 1452 358 
+Q 1587 262 1760 262 
+z
+" transform="scale(0.015625)"/>
+      <path id="sourceserif4Blog-600-8e" d="M 845 0 
+L 813 128 
+L 2848 3558 
+L 2816 3270 
+L 2784 3437 
+L 333 3437 
+L 333 4102 
+L 3219 4102 
+L 3219 3680 
+L 1677 0 
+L 845 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="sourceserif4Blog-600-8a" d="M 1632 -83 
+Q 1056 -83 713 150 
+Q 371 384 282 845 
+Q 327 979 426 1056 
+Q 525 1133 666 1133 
+Q 845 1133 954 1027 
+Q 1063 922 1114 646 
+L 1203 102 
+L 896 333 
+Q 1024 288 1165 269 
+Q 1306 250 1472 250 
+Q 1792 250 1997 355 
+Q 2202 461 2304 659 
+Q 2407 858 2407 1126 
+Q 2407 1389 2301 1574 
+Q 2195 1760 1984 1856 
+Q 1773 1952 1453 1952 
+L 1184 1952 
+L 1184 2317 
+L 1415 2317 
+Q 1715 2317 1913 2409 
+Q 2112 2502 2211 2684 
+Q 2311 2867 2311 3123 
+Q 2311 3366 2224 3526 
+Q 2138 3686 1965 3769 
+Q 1792 3853 1536 3853 
+Q 1389 3853 1258 3833 
+Q 1127 3814 986 3782 
+L 1338 3994 
+L 1235 3482 
+Q 1184 3251 1081 3152 
+Q 979 3053 800 3053 
+Q 653 3053 563 3123 
+Q 474 3194 435 3309 
+Q 493 3597 666 3795 
+Q 839 3994 1111 4090 
+Q 1383 4186 1728 4186 
+Q 2170 4186 2480 4061 
+Q 2791 3936 2960 3712 
+Q 3130 3488 3130 3194 
+Q 3130 2912 2982 2688 
+Q 2835 2464 2563 2326 
+Q 2291 2189 1901 2144 
+L 1901 2150 
+Q 2355 2118 2649 1993 
+Q 2944 1869 3091 1648 
+Q 3239 1427 3239 1101 
+Q 3239 768 3053 502 
+Q 2867 237 2509 77 
+Q 2151 -83 1632 -83 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#sourceserif4Blog-600-10c"/>
+     <use xlink:href="#sourceserif4Blog-600-87" transform="translate(54.796875 0)"/>
+     <use xlink:href="#sourceserif4Blog-600-9b" transform="translate(109.5 0)"/>
+     <use xlink:href="#sourceserif4Blog-600-8e" transform="translate(140.203125 0)"/>
+     <use xlink:href="#sourceserif4Blog-600-8a" transform="translate(194.90625 0)"/>
+    </g>
+   </g>
+  </g>
+  <g id="line2d_29">
+   <path d="M 2 297.528226 
+L 2 53.165323 
+" style="fill: none; stroke: #a6b89e; stroke-width: 1.4; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_30">
+   <path d="M 14 112.040323 
+L 206 112.040323 
+" style="fill: none; stroke: #dce4d7; stroke-width: 0.65; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_31">
+   <path d="M 14 175.346774 
+L 206 175.346774 
+" style="fill: none; stroke: #dce4d7; stroke-width: 0.65; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_32">
+   <path d="M 14 238.653226 
+L 206 238.653226 
+" style="fill: none; stroke: #dce4d7; stroke-width: 0.65; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_33">
+   <path d="M 2 356.612903 
+L 2 310.612903 
+" style="fill: none; stroke: #885624; stroke-width: 2.2; stroke-linecap: square"/>
+  </g>
+  <g id="text_15">
+   <!-- Direct product-limit -->
+   <g style="fill: #263c30" transform="translate(14 85.986784) scale(0.22 -0.22)">
+    <defs>
+     <path id="sourceserif4Blog-600-5" d="M 224 0 
+L 224 378 
+L 1037 422 
+L 1146 422 
+L 1146 0 
+L 224 0 
+z
+M 794 0 
+Q 800 326 800 652 
+Q 800 979 800 1312 
+Q 800 1645 800 1984 
+L 800 2298 
+Q 800 2624 800 2947 
+Q 800 3270 800 3600 
+Q 800 3930 794 4250 
+L 1683 4250 
+Q 1683 3930 1680 3603 
+Q 1677 3277 1677 2950 
+Q 1677 2624 1677 2298 
+L 1677 1990 
+Q 1677 1651 1677 1318 
+Q 1677 986 1680 656 
+Q 1683 326 1683 0 
+L 794 0 
+z
+M 1331 0 
+L 1331 384 
+L 2106 384 
+Q 2579 384 2905 589 
+Q 3232 794 3398 1187 
+Q 3565 1581 3565 2144 
+Q 3565 2995 3193 3433 
+Q 2822 3872 2157 3872 
+L 1331 3872 
+L 1331 4250 
+L 2246 4250 
+Q 2925 4250 3430 4013 
+Q 3936 3776 4211 3309 
+Q 4486 2842 4486 2157 
+Q 4486 1472 4195 989 
+Q 3904 506 3379 253 
+Q 2854 0 2138 0 
+L 1331 0 
+z
+M 224 3878 
+L 224 4250 
+L 1146 4250 
+L 1146 3827 
+L 1037 3827 
+L 224 3878 
+z
+" transform="scale(0.015625)"/>
+     <path id="sourceserif4Blog-600-24" d="M 243 0 
+L 243 339 
+L 922 403 
+L 1261 403 
+L 1939 339 
+L 1939 0 
+L 243 0 
+z
+M 685 0 
+Q 691 192 691 429 
+Q 691 666 694 915 
+Q 698 1165 698 1376 
+L 698 1709 
+Q 698 1946 694 2134 
+Q 691 2323 685 2528 
+L 205 2554 
+L 205 2861 
+L 1299 3213 
+L 1510 3181 
+L 1498 2342 
+L 1498 1376 
+Q 1498 1165 1501 915 
+Q 1504 666 1504 429 
+Q 1504 192 1510 0 
+L 685 0 
+z
+M 1075 3770 
+Q 870 3770 729 3904 
+Q 589 4038 589 4243 
+Q 589 4442 729 4579 
+Q 870 4717 1075 4717 
+Q 1293 4717 1433 4579 
+Q 1574 4442 1574 4243 
+Q 1574 4038 1433 3904 
+Q 1293 3770 1075 3770 
+z
+" transform="scale(0.015625)"/>
+     <path id="sourceserif4Blog-600-2d" d="M 243 0 
+L 243 339 
+L 941 403 
+L 1318 403 
+L 2093 339 
+L 2093 0 
+L 243 0 
+z
+M 691 0 
+Q 691 192 694 429 
+Q 698 666 698 915 
+Q 698 1165 698 1376 
+L 698 1728 
+Q 698 1888 698 2019 
+Q 698 2150 694 2272 
+Q 691 2394 691 2528 
+L 205 2554 
+L 205 2861 
+L 1197 3213 
+L 1395 3181 
+L 1459 2336 
+L 1504 2330 
+L 1504 1376 
+Q 1504 1165 1504 915 
+Q 1504 666 1507 429 
+Q 1510 192 1510 0 
+L 691 0 
+z
+M 1434 1786 
+L 1350 2304 
+L 1536 2304 
+Q 1638 2605 1772 2813 
+Q 1907 3021 2076 3129 
+Q 2246 3238 2445 3238 
+Q 2650 3238 2787 3129 
+Q 2925 3021 2970 2861 
+Q 2957 2637 2841 2489 
+Q 2726 2342 2509 2342 
+Q 2362 2342 2253 2406 
+Q 2144 2470 2048 2579 
+L 1914 2726 
+L 2234 2720 
+Q 1946 2586 1744 2339 
+Q 1542 2093 1434 1786 
+z
+" transform="scale(0.015625)"/>
+     <path id="sourceserif4Blog-600-20" d="M 1875 -83 
+Q 1382 -83 1020 112 
+Q 659 307 460 672 
+Q 262 1037 262 1549 
+Q 262 2061 467 2445 
+Q 672 2829 1027 3043 
+Q 1382 3258 1837 3258 
+Q 2246 3258 2550 3098 
+Q 2854 2938 3024 2643 
+Q 3194 2349 3194 1952 
+Q 3194 1824 3178 1718 
+Q 3162 1613 3142 1530 
+L 755 1530 
+L 755 1850 
+L 2234 1850 
+Q 2362 1901 2400 1987 
+Q 2438 2074 2438 2214 
+Q 2438 2445 2364 2598 
+Q 2291 2752 2156 2829 
+Q 2022 2906 1837 2906 
+Q 1626 2906 1456 2781 
+Q 1286 2656 1190 2381 
+Q 1094 2106 1094 1645 
+Q 1094 1254 1222 982 
+Q 1350 710 1580 572 
+Q 1811 435 2099 435 
+Q 2413 435 2621 544 
+Q 2829 653 2995 845 
+L 3226 659 
+Q 3085 442 2902 269 
+Q 2720 96 2473 6 
+Q 2227 -83 1875 -83 
+z
+" transform="scale(0.015625)"/>
+     <path id="sourceserif4Blog-600-1e" d="M 1862 -83 
+Q 1376 -83 1014 115 
+Q 653 314 457 678 
+Q 262 1043 262 1542 
+Q 262 2067 473 2448 
+Q 685 2829 1056 3043 
+Q 1427 3258 1888 3258 
+Q 2253 3258 2521 3146 
+Q 2790 3034 2956 2851 
+Q 3123 2669 3174 2451 
+Q 3142 2291 3049 2195 
+Q 2957 2099 2797 2099 
+Q 2611 2099 2502 2217 
+Q 2394 2336 2355 2541 
+L 2234 3085 
+L 2656 2771 
+Q 2515 2835 2364 2873 
+Q 2214 2912 2016 2912 
+Q 1754 2912 1549 2768 
+Q 1344 2624 1225 2342 
+Q 1107 2061 1107 1651 
+Q 1107 1248 1235 982 
+Q 1363 717 1580 579 
+Q 1798 442 2086 442 
+Q 2278 442 2428 496 
+Q 2579 550 2704 636 
+Q 2829 723 2931 845 
+L 3174 634 
+Q 3059 435 2889 272 
+Q 2720 109 2470 13 
+Q 2221 -83 1862 -83 
+z
+" transform="scale(0.015625)"/>
+     <path id="sourceserif4Blog-600-2f" d="M 1011 2733 
+L 1011 3155 
+L 2208 3155 
+L 2208 2733 
+L 1011 2733 
+z
+M 1478 -77 
+Q 1075 -77 838 134 
+Q 602 346 602 806 
+Q 602 941 602 1069 
+Q 602 1197 602 1350 
+L 602 2733 
+L 102 2733 
+L 102 3085 
+L 896 3187 
+L 608 2970 
+L 928 4058 
+L 1446 4058 
+L 1382 2970 
+L 1408 2906 
+L 1408 864 
+Q 1408 621 1507 518 
+Q 1606 416 1786 416 
+Q 1894 416 1987 448 
+Q 2080 480 2163 525 
+L 2310 262 
+Q 2240 179 2125 99 
+Q 2010 19 1846 -29 
+Q 1683 -77 1478 -77 
+z
+" transform="scale(0.015625)"/>
+     <path id="sourceserif4Blog-600-1" transform="scale(0.015625)"/>
+     <path id="sourceserif4Blog-600-2b" d="M 237 -1459 
+L 237 -1120 
+L 934 -1056 
+L 1299 -1056 
+L 2048 -1120 
+L 2048 -1459 
+L 237 -1459 
+z
+M 691 -1459 
+Q 698 -1229 698 -1005 
+Q 698 -781 701 -566 
+Q 704 -352 704 -134 
+L 704 1722 
+Q 704 1882 701 2016 
+Q 698 2150 698 2272 
+Q 698 2394 691 2528 
+L 211 2554 
+L 211 2861 
+L 1197 3213 
+L 1389 3181 
+L 1466 2598 
+L 1504 2566 
+L 1504 563 
+L 1472 538 
+L 1498 -179 
+Q 1498 -378 1498 -592 
+Q 1498 -806 1501 -1020 
+Q 1504 -1235 1504 -1459 
+L 691 -1459 
+z
+M 2458 -83 
+Q 2221 -83 2045 -9 
+Q 1869 64 1734 205 
+Q 1600 346 1485 544 
+L 1229 544 
+L 1261 992 
+Q 1485 710 1689 563 
+Q 1894 416 2157 416 
+Q 2381 416 2557 537 
+Q 2733 659 2835 912 
+Q 2938 1165 2938 1568 
+Q 2938 2163 2726 2448 
+Q 2515 2733 2182 2733 
+Q 2010 2733 1856 2662 
+Q 1702 2592 1552 2464 
+Q 1402 2336 1248 2150 
+L 1222 2598 
+L 1485 2598 
+Q 1613 2797 1757 2944 
+Q 1901 3091 2083 3174 
+Q 2266 3258 2509 3258 
+Q 2874 3258 3162 3062 
+Q 3450 2867 3619 2499 
+Q 3789 2131 3789 1594 
+Q 3789 1062 3609 688 
+Q 3430 314 3132 115 
+Q 2835 -83 2458 -83 
+z
+" transform="scale(0.015625)"/>
+     <path id="sourceserif4Blog-600-2a" d="M 1888 -83 
+Q 1446 -83 1075 109 
+Q 704 301 483 675 
+Q 262 1050 262 1581 
+Q 262 2112 486 2489 
+Q 710 2867 1081 3062 
+Q 1453 3258 1888 3258 
+Q 2317 3258 2688 3066 
+Q 3059 2874 3286 2502 
+Q 3514 2131 3514 1594 
+Q 3514 1062 3290 684 
+Q 3066 307 2698 112 
+Q 2330 -83 1888 -83 
+z
+M 1888 275 
+Q 2131 275 2304 416 
+Q 2477 557 2566 841 
+Q 2656 1126 2656 1574 
+Q 2656 2029 2566 2320 
+Q 2477 2611 2304 2748 
+Q 2131 2886 1888 2886 
+Q 1645 2886 1472 2748 
+Q 1299 2611 1209 2323 
+Q 1120 2035 1120 1587 
+Q 1120 1133 1209 845 
+Q 1299 557 1472 416 
+Q 1645 275 1888 275 
+z
+" transform="scale(0.015625)"/>
+     <path id="sourceserif4Blog-600-1f" d="M 1568 -83 
+Q 1190 -83 892 112 
+Q 595 307 428 675 
+Q 262 1043 262 1568 
+Q 262 2093 444 2470 
+Q 627 2848 931 3053 
+Q 1235 3258 1613 3258 
+Q 1850 3258 2016 3184 
+Q 2182 3110 2310 2976 
+Q 2438 2842 2541 2669 
+L 2797 2669 
+L 2765 2234 
+Q 2534 2490 2339 2621 
+Q 2144 2752 1907 2752 
+Q 1677 2752 1497 2630 
+Q 1318 2509 1216 2249 
+Q 1114 1990 1114 1587 
+Q 1114 1190 1213 934 
+Q 1312 678 1491 556 
+Q 1670 435 1901 435 
+Q 2163 435 2361 579 
+Q 2560 723 2765 992 
+L 2790 557 
+L 2547 557 
+Q 2438 371 2307 227 
+Q 2176 83 1997 0 
+Q 1818 -83 1568 -83 
+z
+M 2637 -51 
+L 2566 614 
+L 2547 621 
+L 2547 2560 
+L 2586 2598 
+L 2566 4045 
+L 2048 4141 
+L 2048 4435 
+L 3162 4666 
+L 3360 4634 
+L 3347 3789 
+L 3347 410 
+L 3808 326 
+L 3808 0 
+L 2637 -51 
+z
+" transform="scale(0.015625)"/>
+     <path id="sourceserif4Blog-600-30" d="M 1517 -83 
+Q 1069 -83 825 185 
+Q 582 454 589 1037 
+L 602 2854 
+L 819 2611 
+L 128 2758 
+L 128 3053 
+L 1210 3194 
+L 1402 3162 
+L 1389 2336 
+L 1389 1139 
+Q 1389 800 1510 656 
+Q 1632 512 1875 512 
+Q 2022 512 2179 566 
+Q 2336 621 2489 723 
+Q 2643 826 2790 954 
+L 2848 646 
+L 2656 646 
+Q 2522 429 2352 262 
+Q 2182 96 1977 6 
+Q 1773 -83 1517 -83 
+z
+M 2758 -58 
+L 2688 672 
+L 2656 678 
+L 2662 2662 
+L 2202 2758 
+L 2202 3046 
+L 3270 3194 
+L 3469 3162 
+L 3462 2336 
+L 3462 403 
+L 3910 314 
+L 3910 0 
+L 2758 -58 
+z
+" transform="scale(0.015625)"/>
+     <path id="sourceserif4Blog-600-b2" d="M 269 1402 
+L 269 1946 
+L 1875 1946 
+L 1875 1402 
+L 269 1402 
+z
+" transform="scale(0.015625)"/>
+     <path id="sourceserif4Blog-600-27" d="M 211 0 
+L 211 339 
+L 909 403 
+L 1242 403 
+L 1952 339 
+L 1952 0 
+L 211 0 
+z
+M 672 0 
+Q 678 230 678 460 
+Q 678 691 681 921 
+Q 685 1152 685 1376 
+L 685 4045 
+L 186 4141 
+L 186 4435 
+L 1293 4666 
+L 1498 4634 
+L 1485 3789 
+L 1485 1376 
+Q 1485 1152 1485 921 
+Q 1485 691 1488 460 
+Q 1491 230 1491 0 
+L 672 0 
+z
+" transform="scale(0.015625)"/>
+     <path id="sourceserif4Blog-600-28" d="M 237 0 
+L 237 339 
+L 928 403 
+L 1261 403 
+L 1907 339 
+L 1907 0 
+L 237 0 
+z
+M 685 0 
+Q 685 192 688 429 
+Q 691 666 691 915 
+Q 691 1165 691 1376 
+L 691 1722 
+Q 691 1882 694 2016 
+Q 698 2150 694 2272 
+Q 691 2394 685 2528 
+L 205 2554 
+L 205 2861 
+L 1184 3213 
+L 1382 3181 
+L 1466 2490 
+L 1504 2483 
+L 1504 1376 
+Q 1504 1165 1504 915 
+Q 1504 666 1507 429 
+Q 1510 192 1510 0 
+L 685 0 
+z
+M 2304 0 
+L 2304 339 
+L 2957 403 
+L 3290 403 
+L 3942 339 
+L 3942 0 
+L 2304 0 
+z
+M 2720 0 
+Q 2720 192 2723 429 
+Q 2726 666 2726 912 
+Q 2726 1158 2726 1376 
+L 2726 2003 
+Q 2726 2355 2617 2505 
+Q 2509 2656 2246 2656 
+Q 2099 2656 1948 2608 
+Q 1798 2560 1651 2464 
+Q 1504 2368 1357 2240 
+L 1318 2566 
+L 1498 2566 
+Q 1632 2758 1795 2915 
+Q 1958 3072 2163 3165 
+Q 2368 3258 2605 3258 
+Q 3059 3258 3289 2979 
+Q 3520 2701 3520 2138 
+L 3520 1376 
+Q 3520 1158 3523 912 
+Q 3526 666 3526 429 
+Q 3526 192 3533 0 
+L 2720 0 
+z
+M 4333 0 
+L 4333 339 
+L 4979 403 
+L 5318 403 
+L 5990 339 
+L 5990 0 
+L 4333 0 
+z
+M 4742 0 
+Q 4742 192 4745 429 
+Q 4749 666 4749 912 
+Q 4749 1158 4749 1376 
+L 4749 2010 
+Q 4749 2368 4637 2512 
+Q 4525 2656 4269 2656 
+Q 4128 2656 3981 2608 
+Q 3834 2560 3683 2470 
+Q 3533 2381 3379 2240 
+L 3334 2560 
+L 3514 2560 
+Q 3654 2771 3824 2928 
+Q 3994 3085 4189 3171 
+Q 4384 3258 4627 3258 
+Q 5082 3258 5315 2982 
+Q 5549 2707 5549 2150 
+L 5549 1376 
+Q 5549 1158 5552 912 
+Q 5555 666 5555 429 
+Q 5555 192 5562 0 
+L 4742 0 
+z
+" transform="scale(0.015625)"/>
+    </defs>
+    <use xlink:href="#sourceserif4Blog-600-5"/>
+    <use xlink:href="#sourceserif4Blog-600-24" transform="translate(74.5 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-2d" transform="translate(108.09375 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-20" transform="translate(154.296875 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-1e" transform="translate(208.296875 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-2f" transform="translate(261.296875 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-1" transform="translate(298.203125 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-2b" transform="translate(321.109375 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-2d" transform="translate(384.40625 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-2a" transform="translate(430.609375 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-1f" transform="translate(489.90625 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-30" transform="translate(551.609375 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-1e" transform="translate(614.90625 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-2f" transform="translate(667.90625 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-b2" transform="translate(703.8125 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-27" transform="translate(737.109375 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-24" transform="translate(770.8125 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-28" transform="translate(804.40625 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-24" transform="translate(900.609375 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-2f" transform="translate(934.203125 0)"/>
+   </g>
+  </g>
+  <g id="text_16">
+   <!-- Clipped product-limit -->
+   <g style="fill: #263c30" transform="translate(14 140.430333) scale(0.22 -0.22)">
+    <defs>
+     <path id="sourceserif4Blog-600-4" d="M 2573 -102 
+Q 2086 -102 1667 42 
+Q 1248 186 937 467 
+Q 627 749 454 1158 
+Q 282 1568 282 2106 
+Q 282 2650 464 3069 
+Q 646 3488 966 3776 
+Q 1286 4064 1705 4211 
+Q 2125 4358 2605 4358 
+Q 2995 4358 3328 4275 
+Q 3661 4192 3910 4058 
+L 3942 3085 
+L 3488 3085 
+L 3277 4032 
+L 3718 3981 
+L 3718 3590 
+Q 3488 3776 3235 3872 
+Q 2982 3968 2694 3968 
+Q 2285 3968 1949 3763 
+Q 1613 3558 1411 3152 
+Q 1210 2746 1210 2131 
+Q 1210 1517 1398 1107 
+Q 1587 698 1920 496 
+Q 2253 294 2675 294 
+Q 2995 294 3270 387 
+Q 3546 480 3782 646 
+L 3782 269 
+L 3334 224 
+L 3546 1178 
+L 4000 1178 
+L 3968 205 
+Q 3725 77 3379 -12 
+Q 3034 -102 2573 -102 
+z
+" transform="scale(0.015625)"/>
+    </defs>
+    <use xlink:href="#sourceserif4Blog-600-4"/>
+    <use xlink:href="#sourceserif4Blog-600-27" transform="translate(66.296875 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-24" transform="translate(100 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-2b" transform="translate(132.59375 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-2b" transform="translate(195.09375 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-20" transform="translate(258.6875 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-1f" transform="translate(312.6875 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-1" transform="translate(375.09375 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-2b" transform="translate(398 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-2d" transform="translate(461.296875 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-2a" transform="translate(507.5 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-1f" transform="translate(566.796875 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-30" transform="translate(628.5 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-1e" transform="translate(691.796875 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-2f" transform="translate(744.796875 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-b2" transform="translate(780.703125 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-27" transform="translate(814 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-24" transform="translate(847.703125 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-28" transform="translate(881.296875 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-24" transform="translate(977.5 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-2f" transform="translate(1011.09375 0)"/>
+   </g>
+  </g>
+  <g id="text_17">
+   <!-- clip $\delta_t$ at 0.99 -->
+   <g style="fill: #4f6051" transform="translate(14 165.798718) scale(0.19 -0.19)">
+    <defs>
+     <path id="interBlog-400-92" d="M 1916 -75 
+Q 1441 -75 1083 150 
+Q 725 375 525 781 
+Q 325 1188 325 1725 
+Q 325 2272 525 2680 
+Q 725 3088 1083 3313 
+Q 1441 3538 1916 3538 
+Q 2169 3538 2394 3472 
+Q 2619 3406 2805 3282 
+Q 2991 3159 3125 2979 
+Q 3259 2800 3331 2572 
+L 2791 2419 
+Q 2753 2553 2675 2665 
+Q 2597 2778 2486 2861 
+Q 2375 2944 2231 2989 
+Q 2088 3034 1916 3034 
+Q 1566 3034 1341 2851 
+Q 1116 2669 1006 2372 
+Q 897 2075 897 1725 
+Q 897 1381 1006 1086 
+Q 1116 791 1341 609 
+Q 1566 428 1916 428 
+Q 2091 428 2237 475 
+Q 2384 522 2498 608 
+Q 2613 694 2691 812 
+Q 2769 931 2806 1072 
+L 3344 919 
+Q 3275 684 3139 501 
+Q 3003 319 2815 189 
+Q 2628 59 2400 -8 
+Q 2172 -75 1916 -75 
+z
+" transform="scale(0.015625)"/>
+     <path id="interBlog-400-b7" d="M 1056 4656 
+L 1056 0 
+L 494 0 
+L 494 4656 
+L 1056 4656 
+z
+" transform="scale(0.015625)"/>
+     <path id="interBlog-400-a7" d="M 494 0 
+L 494 3494 
+L 1056 3494 
+L 1056 0 
+L 494 0 
+z
+M 778 4066 
+Q 619 4066 503 4175 
+Q 387 4284 387 4438 
+Q 387 4594 503 4701 
+Q 619 4809 778 4809 
+Q 940 4809 1056 4701 
+Q 1172 4594 1172 4438 
+Q 1172 4284 1056 4175 
+Q 940 4066 778 4066 
+z
+" transform="scale(0.015625)"/>
+     <path id="interBlog-400-cf" d="M 494 -1306 
+L 494 3494 
+L 1038 3494 
+L 1038 2934 
+L 1100 2934 
+Q 1159 3028 1265 3170 
+Q 1372 3313 1572 3425 
+Q 1772 3538 2113 3538 
+Q 2550 3538 2883 3319 
+Q 3216 3100 3405 2695 
+Q 3594 2291 3594 1738 
+Q 3594 1181 3406 775 
+Q 3219 369 2886 147 
+Q 2553 -75 2116 -75 
+Q 1784 -75 1581 39 
+Q 1378 153 1268 298 
+Q 1159 444 1100 541 
+L 1056 541 
+L 1056 -1306 
+L 494 -1306 
+z
+M 2031 428 
+Q 2359 428 2579 604 
+Q 2800 781 2911 1079 
+Q 3022 1378 3022 1744 
+Q 3022 2106 2912 2398 
+Q 2803 2691 2583 2862 
+Q 2363 3034 2031 3034 
+Q 1709 3034 1490 2871 
+Q 1272 2709 1161 2420 
+Q 1050 2131 1050 1744 
+Q 1050 1356 1162 1059 
+Q 1275 763 1495 595 
+Q 1716 428 2031 428 
+z
+" transform="scale(0.015625)"/>
+     <path id="interBlog-400-1cd" transform="scale(0.015625)"/>
+     <path id="DejaVuSans-Oblique-348" d="M 3472 4053 
+Q 3197 4272 2450 4272 
+Q 1659 4272 1588 3906 
+Q 1531 3619 2328 3469 
+Q 2953 3353 3253 3003 
+Q 3616 2581 3447 1716 
+Q 3284 888 2763 400 
+Q 2238 -91 1488 -91 
+Q 741 -91 406 400 
+Q 72 888 241 1747 
+Q 363 2384 891 2900 
+Q 1097 3100 1353 3213 
+Q 913 3459 1000 3900 
+Q 1166 4750 2544 4750 
+Q 3234 4750 3566 4531 
+L 3472 4053 
+z
+M 1753 3056 
+Q 1525 2966 1306 2738 
+Q 969 2384 847 1747 
+Q 722 1113 919 756 
+Q 1119 397 1584 397 
+Q 2044 397 2381 759 
+Q 2722 1122 2838 1716 
+Q 2956 2338 2731 2638 
+Q 2491 2959 2103 2994 
+Q 1906 3013 1753 3056 
+z
+" transform="scale(0.015625)"/>
+     <path id="DejaVuSans-Oblique-57" d="M 2706 3500 
+L 2619 3053 
+L 1472 3053 
+L 1100 1153 
+Q 1081 1047 1072 975 
+Q 1063 903 1063 863 
+Q 1063 663 1183 572 
+Q 1303 481 1569 481 
+L 2150 481 
+L 2053 0 
+L 1503 0 
+Q 991 0 739 200 
+Q 488 400 488 806 
+Q 488 878 497 964 
+Q 506 1050 525 1153 
+L 897 3053 
+L 409 3053 
+L 500 3500 
+L 978 3500 
+L 1172 4494 
+L 1747 4494 
+L 1556 3500 
+L 2706 3500 
+z
+" transform="scale(0.015625)"/>
+     <path id="interBlog-400-82" d="M 1472 -81 
+Q 1141 -81 870 44 
+Q 600 169 440 409 
+Q 281 650 281 994 
+Q 281 1294 400 1481 
+Q 519 1669 717 1776 
+Q 916 1884 1156 1937 
+Q 1397 1991 1641 2022 
+Q 1953 2063 2150 2084 
+Q 2347 2106 2442 2159 
+Q 2538 2213 2538 2341 
+L 2538 2359 
+Q 2538 2578 2456 2729 
+Q 2375 2881 2212 2962 
+Q 2050 3044 1806 3044 
+Q 1556 3044 1378 2966 
+Q 1200 2888 1089 2770 
+Q 978 2653 922 2531 
+L 381 2709 
+Q 516 3028 744 3208 
+Q 972 3388 1247 3463 
+Q 1522 3538 1791 3538 
+Q 1966 3538 2189 3495 
+Q 2413 3453 2620 3328 
+Q 2828 3203 2964 2958 
+Q 3100 2713 3100 2303 
+L 3100 0 
+L 2547 0 
+L 2547 475 
+L 2509 475 
+Q 2450 353 2319 223 
+Q 2188 94 1978 6 
+Q 1769 -81 1472 -81 
+z
+M 1569 416 
+Q 1881 416 2097 537 
+Q 2313 659 2425 854 
+Q 2538 1050 2538 1263 
+L 2538 1747 
+Q 2503 1706 2387 1673 
+Q 2272 1641 2123 1616 
+Q 1975 1591 1836 1573 
+Q 1697 1556 1616 1547 
+Q 1413 1522 1236 1461 
+Q 1059 1400 953 1283 
+Q 847 1166 847 966 
+Q 847 784 940 662 
+Q 1034 541 1196 478 
+Q 1359 416 1569 416 
+z
+" transform="scale(0.015625)"/>
+     <path id="interBlog-400-d9" d="M 1869 3494 
+L 1869 3013 
+L 63 3013 
+L 63 3494 
+L 1869 3494 
+z
+M 588 4325 
+L 1150 4325 
+L 1150 906 
+Q 1150 672 1245 564 
+Q 1341 456 1563 456 
+Q 1616 456 1698 468 
+Q 1781 481 1850 494 
+L 1966 19 
+Q 1878 -13 1767 -28 
+Q 1656 -44 1547 -44 
+Q 1094 -44 841 195 
+Q 588 434 588 863 
+L 588 4325 
+z
+" transform="scale(0.015625)"/>
+     <path id="interBlog-400-16b" d="M 922 -41 
+Q 747 -41 623 82 
+Q 500 206 500 381 
+Q 500 556 623 679 
+Q 747 803 922 803 
+Q 1097 803 1220 679 
+Q 1344 556 1344 381 
+Q 1344 206 1220 82 
+Q 1097 -41 922 -41 
+z
+" transform="scale(0.015625)"/>
+     <path id="interBlog-400-10b" d="M 1884 -63 
+Q 1488 -63 1178 93 
+Q 869 250 672 531 
+Q 475 813 419 1184 
+L 1006 1184 
+Q 1078 875 1297 669 
+Q 1516 463 1884 463 
+Q 2241 463 2497 672 
+Q 2753 881 2892 1278 
+Q 3031 1675 3031 2238 
+L 2994 2238 
+Q 2869 2047 2694 1908 
+Q 2519 1769 2305 1692 
+Q 2091 1616 1847 1616 
+Q 1447 1616 1112 1814 
+Q 778 2013 579 2361 
+Q 381 2709 381 3156 
+Q 381 3591 578 3948 
+Q 775 4306 1129 4517 
+Q 1484 4728 1963 4719 
+Q 2250 4716 2537 4608 
+Q 2825 4500 3062 4253 
+Q 3300 4006 3444 3581 
+Q 3588 3156 3588 2513 
+Q 3588 1894 3470 1416 
+Q 3353 938 3131 608 
+Q 2909 278 2593 107 
+Q 2278 -63 1884 -63 
+z
+M 1934 2134 
+Q 2147 2134 2331 2218 
+Q 2516 2303 2653 2448 
+Q 2791 2594 2869 2780 
+Q 2947 2966 2947 3172 
+Q 2947 3441 2817 3673 
+Q 2688 3906 2464 4051 
+Q 2241 4197 1953 4197 
+Q 1672 4197 1448 4058 
+Q 1225 3919 1094 3683 
+Q 963 3447 963 3159 
+Q 963 2875 1089 2642 
+Q 1216 2409 1434 2271 
+Q 1653 2134 1934 2134 
+z
+" transform="scale(0.015625)"/>
+    </defs>
+    <use xlink:href="#interBlog-400-92" transform="translate(0 0.859375)"/>
+    <use xlink:href="#interBlog-400-b7" transform="translate(57.128906 0.859375)"/>
+    <use xlink:href="#interBlog-400-a7" transform="translate(81.347656 0.859375)"/>
+    <use xlink:href="#interBlog-400-cf" transform="translate(105.566406 0.859375)"/>
+    <use xlink:href="#interBlog-400-1cd" transform="translate(166.796875 0.859375)"/>
+    <use xlink:href="#DejaVuSans-Oblique-348" transform="translate(194.921875 0.859375)"/>
+    <use xlink:href="#DejaVuSans-Oblique-57" transform="translate(256.103516 -14.140576) scale(0.7)"/>
+    <use xlink:href="#interBlog-400-1cd" transform="translate(286.28418 0.859375)"/>
+    <use xlink:href="#interBlog-400-82" transform="translate(314.40918 0.859375)"/>
+    <use xlink:href="#interBlog-400-d9" transform="translate(370.561523 0.859375)"/>
+    <use xlink:href="#interBlog-400-1cd" transform="translate(403.276367 0.859375)"/>
+    <use xlink:href="#interBlog-400-102" transform="translate(431.401367 0.859375)"/>
+    <use xlink:href="#interBlog-400-16b" transform="translate(494.487305 0.859375)"/>
+    <use xlink:href="#interBlog-400-10b" transform="translate(523.295898 0.859375)"/>
+    <use xlink:href="#interBlog-400-10b" transform="translate(585.307617 0.859375)"/>
+   </g>
+  </g>
+  <g id="text_18">
+   <!-- Constant baseline -->
+   <g style="fill: #263c30" transform="translate(14 206.069128) scale(0.22 -0.22)">
+    <defs>
+     <path id="sourceserif4Blog-600-29" d="M 237 0 
+L 237 339 
+L 928 403 
+L 1261 403 
+L 1914 339 
+L 1914 0 
+L 237 0 
+z
+M 685 0 
+Q 685 192 688 429 
+Q 691 666 691 915 
+Q 691 1165 691 1376 
+L 691 1722 
+Q 691 1882 691 2016 
+Q 691 2150 688 2272 
+Q 685 2394 685 2528 
+L 205 2554 
+L 205 2861 
+L 1184 3213 
+L 1382 3181 
+L 1466 2490 
+L 1504 2490 
+L 1504 1376 
+Q 1504 1165 1504 915 
+Q 1504 666 1507 429 
+Q 1510 192 1510 0 
+L 685 0 
+z
+M 2336 0 
+L 2336 339 
+L 2995 403 
+L 3328 403 
+L 4013 339 
+L 4013 0 
+L 2336 0 
+z
+M 2758 0 
+Q 2758 192 2761 429 
+Q 2765 666 2765 912 
+Q 2765 1158 2765 1376 
+L 2765 2016 
+Q 2765 2368 2649 2512 
+Q 2534 2656 2278 2656 
+Q 2131 2656 1980 2611 
+Q 1830 2566 1673 2470 
+Q 1517 2374 1363 2240 
+L 1331 2586 
+L 1510 2586 
+Q 1658 2784 1824 2934 
+Q 1990 3085 2195 3171 
+Q 2400 3258 2630 3258 
+Q 3091 3258 3328 2979 
+Q 3565 2701 3565 2138 
+L 3565 1376 
+Q 3565 1158 3568 912 
+Q 3571 666 3571 429 
+Q 3571 192 3578 0 
+L 2758 0 
+z
+" transform="scale(0.015625)"/>
+     <path id="sourceserif4Blog-600-2e" d="M 1395 -83 
+Q 1062 -83 784 -19 
+Q 506 45 288 154 
+L 282 934 
+L 730 934 
+L 883 147 
+L 576 141 
+L 576 467 
+Q 736 371 941 316 
+Q 1146 262 1395 262 
+Q 1626 262 1766 323 
+Q 1907 384 1977 486 
+Q 2048 589 2048 723 
+Q 2048 909 1910 1021 
+Q 1773 1133 1453 1235 
+L 1229 1312 
+Q 941 1402 729 1530 
+Q 518 1658 406 1840 
+Q 294 2022 294 2272 
+Q 294 2554 448 2778 
+Q 602 3002 896 3130 
+Q 1190 3258 1594 3258 
+Q 1882 3258 2141 3194 
+Q 2400 3130 2605 3021 
+L 2579 2304 
+L 2131 2304 
+L 1997 3027 
+L 2278 3027 
+L 2278 2733 
+Q 2125 2822 1958 2864 
+Q 1792 2906 1600 2906 
+Q 1306 2906 1162 2794 
+Q 1018 2682 1018 2496 
+Q 1018 2323 1146 2217 
+Q 1274 2112 1606 2003 
+L 1805 1939 
+Q 2125 1843 2349 1702 
+Q 2573 1562 2681 1376 
+Q 2790 1190 2790 934 
+Q 2790 634 2624 403 
+Q 2458 173 2147 45 
+Q 1837 -83 1395 -83 
+z
+" transform="scale(0.015625)"/>
+     <path id="sourceserif4Blog-600-1c" d="M 1139 -90 
+Q 768 -90 518 124 
+Q 269 339 269 742 
+Q 269 986 374 1171 
+Q 480 1357 726 1504 
+Q 973 1651 1402 1760 
+Q 1574 1811 1750 1856 
+Q 1926 1901 2099 1949 
+Q 2272 1997 2438 2042 
+L 2438 1773 
+Q 2234 1709 2019 1641 
+Q 1805 1574 1594 1504 
+Q 1370 1440 1248 1347 
+Q 1126 1254 1078 1142 
+Q 1030 1030 1030 896 
+Q 1030 672 1168 550 
+Q 1306 429 1536 429 
+Q 1670 429 1782 473 
+Q 1894 518 2025 611 
+Q 2157 704 2323 838 
+L 2362 486 
+L 2106 486 
+Q 1984 333 1856 198 
+Q 1728 64 1558 -13 
+Q 1389 -90 1139 -90 
+z
+M 2861 -83 
+Q 2554 -83 2374 93 
+Q 2195 269 2163 602 
+L 2144 614 
+L 2144 2176 
+Q 2144 2451 2080 2611 
+Q 2016 2771 1878 2838 
+Q 1741 2906 1523 2906 
+Q 1370 2906 1226 2883 
+Q 1082 2861 928 2797 
+L 1229 3072 
+L 1165 2541 
+Q 1139 2278 1027 2166 
+Q 915 2054 749 2054 
+Q 576 2054 480 2137 
+Q 384 2221 352 2362 
+Q 422 2771 793 3014 
+Q 1165 3258 1760 3258 
+Q 2138 3258 2403 3139 
+Q 2669 3021 2803 2771 
+Q 2938 2522 2938 2112 
+L 2938 698 
+Q 2938 544 2995 473 
+Q 3053 403 3162 403 
+Q 3238 403 3296 425 
+Q 3354 448 3411 493 
+L 3520 256 
+Q 3418 102 3254 9 
+Q 3091 -83 2861 -83 
+z
+" transform="scale(0.015625)"/>
+     <path id="sourceserif4Blog-600-1d" d="M 224 0 
+L 224 320 
+L 678 416 
+Q 678 570 678 736 
+Q 678 902 681 1068 
+Q 685 1235 685 1376 
+L 685 4051 
+L 186 4141 
+L 186 4435 
+L 1280 4666 
+L 1485 4634 
+L 1472 3789 
+L 1453 2605 
+L 1485 2560 
+L 1485 589 
+L 1466 582 
+L 1370 -58 
+L 224 0 
+z
+M 2445 -83 
+Q 2202 -83 2026 -6 
+Q 1850 70 1712 214 
+Q 1574 358 1459 563 
+L 1216 563 
+L 1248 992 
+Q 1472 710 1686 563 
+Q 1901 416 2150 416 
+Q 2374 416 2550 537 
+Q 2726 659 2825 915 
+Q 2925 1171 2925 1568 
+Q 2925 2170 2713 2451 
+Q 2502 2733 2163 2733 
+Q 2003 2733 1849 2662 
+Q 1696 2592 1545 2464 
+Q 1395 2336 1235 2157 
+L 1210 2605 
+L 1478 2605 
+Q 1613 2810 1757 2957 
+Q 1901 3104 2080 3181 
+Q 2259 3258 2496 3258 
+Q 2861 3258 3149 3066 
+Q 3437 2874 3603 2502 
+Q 3770 2131 3770 1600 
+Q 3770 1075 3594 694 
+Q 3418 314 3120 115 
+Q 2822 -83 2445 -83 
+z
+" transform="scale(0.015625)"/>
+    </defs>
+    <use xlink:href="#sourceserif4Blog-600-4"/>
+    <use xlink:href="#sourceserif4Blog-600-2a" transform="translate(66.296875 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-29" transform="translate(125.296875 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-2e" transform="translate(190.5 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-2f" transform="translate(238 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-1c" transform="translate(274.90625 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-29" transform="translate(330.3125 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-2f" transform="translate(394.8125 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-1" transform="translate(431.71875 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-1d" transform="translate(454.625 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-1c" transform="translate(517.515625 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-2e" transform="translate(573.015625 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-20" transform="translate(620.515625 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-27" transform="translate(673.3125 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-24" transform="translate(707.015625 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-29" transform="translate(740.609375 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-20" transform="translate(805.8125 0)"/>
+   </g>
+  </g>
+  <g id="text_19">
+   <!-- $\lambda_0=1$ -->
+   <g style="fill: #4f6051" transform="translate(14 229.105169) scale(0.19 -0.19)">
+    <defs>
+     <path id="DejaVuSans-Oblique-34f" d="M 2350 4316 
+L 3125 0 
+L 2516 0 
+L 2038 2588 
+L 328 0 
+L -281 0 
+L 1903 3356 
+L 1794 3975 
+Q 1725 4369 1391 4369 
+L 1091 4369 
+L 1184 4863 
+L 1550 4856 
+Q 2253 4847 2350 4316 
+z
+" transform="scale(0.015625)"/>
+     <path id="DejaVuSans-13" d="M 2034 4250 
+Q 1547 4250 1301 3770 
+Q 1056 3291 1056 2328 
+Q 1056 1369 1301 889 
+Q 1547 409 2034 409 
+Q 2525 409 2770 889 
+Q 3016 1369 3016 2328 
+Q 3016 3291 2770 3770 
+Q 2525 4250 2034 4250 
+z
+M 2034 4750 
+Q 2819 4750 3233 4129 
+Q 3647 3509 3647 2328 
+Q 3647 1150 3233 529 
+Q 2819 -91 2034 -91 
+Q 1250 -91 836 529 
+Q 422 1150 422 2328 
+Q 422 3509 836 4129 
+Q 1250 4750 2034 4750 
+z
+" transform="scale(0.015625)"/>
+     <path id="DejaVuSans-20" d="M 678 2906 
+L 4684 2906 
+L 4684 2381 
+L 678 2381 
+L 678 2906 
+z
+M 678 1631 
+L 4684 1631 
+L 4684 1100 
+L 678 1100 
+L 678 1631 
+z
+" transform="scale(0.015625)"/>
+     <path id="DejaVuSans-14" d="M 794 531 
+L 1825 531 
+L 1825 4091 
+L 703 3866 
+L 703 4441 
+L 1819 4666 
+L 2450 4666 
+L 2450 531 
+L 3481 531 
+L 3481 0 
+L 794 0 
+L 794 531 
+z
+" transform="scale(0.015625)"/>
+    </defs>
+    <use xlink:href="#DejaVuSans-Oblique-34f" transform="translate(0 0.015625)"/>
+    <use xlink:href="#DejaVuSans-13" transform="translate(59.179688 -14.984326) scale(0.7)"/>
+    <use xlink:href="#DejaVuSans-20" transform="translate(125.932617 0.015625)"/>
+    <use xlink:href="#DejaVuSans-14" transform="translate(229.204102 0.015625)"/>
+   </g>
+  </g>
+  <g id="text_20">
+   <!-- Binary deviation -->
+   <g style="fill: #263c30" transform="translate(14 266.921205) scale(0.22 -0.22)">
+    <defs>
+     <path id="sourceserif4Blog-600-3" d="M 224 0 
+L 224 378 
+L 1037 422 
+L 1126 422 
+L 1126 0 
+L 224 0 
+z
+M 794 0 
+Q 800 333 800 656 
+Q 800 979 800 1308 
+Q 800 1638 800 1965 
+L 800 2291 
+Q 800 2618 800 2944 
+Q 800 3270 800 3600 
+Q 800 3930 794 4250 
+L 1677 4250 
+Q 1677 3930 1673 3603 
+Q 1670 3277 1670 2947 
+Q 1670 2618 1670 2291 
+L 1670 2003 
+Q 1670 1658 1670 1322 
+Q 1670 986 1673 659 
+Q 1677 333 1677 0 
+L 794 0 
+z
+M 1350 0 
+L 1350 384 
+L 2035 384 
+Q 2598 384 2870 592 
+Q 3142 800 3142 1197 
+Q 3142 1613 2876 1821 
+Q 2611 2029 2048 2029 
+L 1286 2029 
+L 1286 2387 
+L 2010 2387 
+Q 2323 2387 2531 2473 
+Q 2739 2560 2841 2729 
+Q 2944 2899 2944 3149 
+Q 2944 3405 2845 3565 
+Q 2746 3725 2550 3798 
+Q 2355 3872 2061 3872 
+L 1350 3872 
+L 1350 4250 
+L 2221 4250 
+Q 2726 4250 3081 4128 
+Q 3437 4006 3619 3782 
+Q 3802 3558 3802 3238 
+Q 3802 2944 3645 2736 
+Q 3488 2528 3190 2406 
+Q 2893 2285 2458 2259 
+L 2458 2214 
+Q 2976 2195 3325 2080 
+Q 3674 1965 3856 1744 
+Q 4038 1523 4038 1203 
+Q 4038 954 3926 733 
+Q 3814 512 3584 349 
+Q 3354 186 2992 93 
+Q 2630 0 2131 0 
+L 1350 0 
+z
+M 224 3878 
+L 224 4250 
+L 1126 4250 
+L 1126 3827 
+L 1037 3827 
+L 224 3878 
+z
+" transform="scale(0.015625)"/>
+     <path id="sourceserif4Blog-600-34" d="M 768 -1530 
+Q 563 -1530 412 -1472 
+Q 262 -1414 172 -1312 
+Q 83 -1210 64 -1094 
+Q 102 -922 227 -829 
+Q 352 -736 538 -736 
+Q 704 -736 829 -809 
+Q 954 -883 1069 -1037 
+L 1235 -1261 
+L 1030 -1293 
+L 1075 -1229 
+Q 1229 -1120 1369 -966 
+Q 1510 -813 1625 -614 
+Q 1741 -416 1837 -192 
+L 1965 134 
+L 2067 166 
+L 2554 1811 
+L 3021 3168 
+L 3482 3168 
+L 2221 -90 
+Q 2035 -570 1830 -890 
+Q 1626 -1210 1366 -1370 
+Q 1107 -1530 768 -1530 
+z
+M 1798 -506 
+L 314 3168 
+L 1222 3168 
+L 2131 480 
+L 2291 416 
+L 1798 -506 
+z
+M 77 2848 
+L 77 3168 
+L 1882 3168 
+L 1882 2842 
+L 1178 2758 
+L 717 2758 
+L 77 2848 
+z
+M 2374 2848 
+L 2374 3168 
+L 3718 3168 
+L 3718 2848 
+L 3174 2765 
+L 3002 2765 
+L 2374 2848 
+z
+" transform="scale(0.015625)"/>
+     <path id="sourceserif4Blog-600-31" d="M 1568 -13 
+L 294 3168 
+L 1197 3168 
+L 2112 595 
+L 2080 595 
+L 2246 1299 
+L 2912 3168 
+L 3392 3168 
+L 2118 -13 
+L 1568 -13 
+z
+M 64 2835 
+L 64 3168 
+L 1843 3168 
+L 1843 2835 
+L 1165 2752 
+L 659 2752 
+L 64 2835 
+z
+M 2291 2835 
+L 2291 3168 
+L 3635 3168 
+L 3635 2835 
+L 3104 2752 
+L 2925 2752 
+L 2291 2835 
+z
+" transform="scale(0.015625)"/>
+    </defs>
+    <use xlink:href="#sourceserif4Blog-600-3"/>
+    <use xlink:href="#sourceserif4Blog-600-24" transform="translate(66.90625 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-29" transform="translate(100.5 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-1c" transform="translate(165.5 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-2d" transform="translate(220.90625 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-34" transform="translate(270.109375 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-1" transform="translate(329.3125 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-1f" transform="translate(352.21875 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-20" transform="translate(414.625 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-31" transform="translate(467.921875 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-24" transform="translate(526.125 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-1c" transform="translate(559.71875 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-2f" transform="translate(615.21875 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-24" transform="translate(652.125 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-2a" transform="translate(685.71875 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-29" transform="translate(744.71875 0)"/>
+   </g>
+  </g>
+  <g id="text_21">
+   <!-- $\delta_t\to\mathbf{1}\{\delta_t&gt;0\}$ -->
+   <g style="fill: #4f6051" transform="translate(14 292.411621) scale(0.19 -0.19)">
+    <defs>
+     <path id="DejaVuSans-c1c" d="M 5050 2147 
+L 5050 1866 
+L 3822 638 
+L 3447 1013 
+L 4175 1741 
+L 366 1741 
+L 366 2272 
+L 4175 2272 
+L 3447 3000 
+L 3822 3375 
+L 5050 2147 
+z
+" transform="scale(0.015625)"/>
+     <path id="DejaVuSans-Bold-14" d="M 750 831 
+L 1813 831 
+L 1813 3847 
+L 722 3622 
+L 722 4441 
+L 1806 4666 
+L 2950 4666 
+L 2950 831 
+L 4013 831 
+L 4013 0 
+L 750 0 
+L 750 831 
+z
+" transform="scale(0.015625)"/>
+     <path id="DejaVuSans-5e" d="M 3272 -594 
+L 3272 -1044 
+L 3078 -1044 
+Q 2300 -1044 2036 -812 
+Q 1772 -581 1772 109 
+L 1772 856 
+Q 1772 1328 1603 1509 
+Q 1434 1691 991 1691 
+L 800 1691 
+L 800 2138 
+L 991 2138 
+Q 1438 2138 1605 2317 
+Q 1772 2497 1772 2963 
+L 1772 3713 
+Q 1772 4403 2036 4633 
+Q 2300 4863 3078 4863 
+L 3272 4863 
+L 3272 4416 
+L 3059 4416 
+Q 2619 4416 2484 4278 
+Q 2350 4141 2350 3700 
+L 2350 2925 
+Q 2350 2434 2208 2212 
+Q 2066 1991 1722 1913 
+Q 2069 1828 2209 1606 
+Q 2350 1384 2350 897 
+L 2350 122 
+Q 2350 -319 2484 -456 
+Q 2619 -594 3059 -594 
+L 3272 -594 
+z
+" transform="scale(0.015625)"/>
+     <path id="DejaVuSans-21" d="M 678 3150 
+L 678 3719 
+L 4684 2266 
+L 4684 1747 
+L 678 294 
+L 678 863 
+L 3897 2003 
+L 678 3150 
+z
+" transform="scale(0.015625)"/>
+     <path id="DejaVuSans-60" d="M 800 -594 
+L 1019 -594 
+Q 1456 -594 1589 -459 
+Q 1722 -325 1722 122 
+L 1722 897 
+Q 1722 1384 1862 1606 
+Q 2003 1828 2350 1913 
+Q 2003 1991 1862 2212 
+Q 1722 2434 1722 2925 
+L 1722 3700 
+Q 1722 4144 1589 4280 
+Q 1456 4416 1019 4416 
+L 800 4416 
+L 800 4863 
+L 997 4863 
+Q 1775 4863 2036 4633 
+Q 2297 4403 2297 3713 
+L 2297 2963 
+Q 2297 2497 2465 2317 
+Q 2634 2138 3078 2138 
+L 3272 2138 
+L 3272 1691 
+L 3078 1691 
+Q 2634 1691 2465 1509 
+Q 2297 1328 2297 856 
+L 2297 109 
+Q 2297 -581 2036 -812 
+Q 1775 -1044 997 -1044 
+L 800 -1044 
+L 800 -594 
+z
+" transform="scale(0.015625)"/>
+    </defs>
+    <use xlink:href="#DejaVuSans-Oblique-348" transform="translate(0 0.015625)"/>
+    <use xlink:href="#DejaVuSans-Oblique-57" transform="translate(61.181641 -14.984326) scale(0.7)"/>
+    <use xlink:href="#DejaVuSans-c1c" transform="translate(110.844727 0.015625)"/>
+    <use xlink:href="#DejaVuSans-Bold-14" transform="translate(214.116211 0.015625)"/>
+    <use xlink:href="#DejaVuSans-5e" transform="translate(283.696289 0.015625)"/>
+    <use xlink:href="#DejaVuSans-Oblique-348" transform="translate(347.319336 0.015625)"/>
+    <use xlink:href="#DejaVuSans-Oblique-57" transform="translate(408.500977 -14.984326) scale(0.7)"/>
+    <use xlink:href="#DejaVuSans-21" transform="translate(458.164062 0.015625)"/>
+    <use xlink:href="#DejaVuSans-13" transform="translate(561.435547 0.015625)"/>
+    <use xlink:href="#DejaVuSans-60" transform="translate(625.058594 0.015625)"/>
+   </g>
+  </g>
+  <g id="text_22">
+   <!-- Cox-OPD -->
+   <g style="fill: #885624" transform="translate(14 341.592903) scale(0.24 -0.24)">
+    <defs>
+     <path id="sourceserif4Blog-600-33" d="M 109 0 
+L 109 339 
+L 691 390 
+L 902 390 
+L 1446 339 
+L 1446 0 
+L 109 0 
+z
+M 250 6 
+L 1645 1824 
+L 1888 1542 
+L 1715 1542 
+L 1267 749 
+L 781 6 
+L 250 6 
+z
+M 1850 0 
+L 1850 339 
+L 2554 403 
+L 2950 403 
+L 3642 339 
+L 3642 0 
+L 1850 0 
+z
+M 2080 1440 
+L 1856 1715 
+L 2010 1715 
+L 2451 2464 
+L 2918 3155 
+L 3430 3155 
+L 2080 1440 
+z
+M 2547 0 
+L 1542 1434 
+L 269 3168 
+L 1197 3168 
+L 2150 1811 
+L 3494 0 
+L 2547 0 
+z
+M 134 2835 
+L 134 3168 
+L 1862 3168 
+L 1862 2835 
+L 1222 2752 
+L 813 2752 
+L 134 2835 
+z
+M 2259 2835 
+L 2259 3168 
+L 3539 3168 
+L 3539 2835 
+L 2957 2752 
+L 2790 2752 
+L 2259 2835 
+z
+" transform="scale(0.015625)"/>
+     <path id="sourceserif4Blog-600-10" d="M 2374 -102 
+Q 1958 -102 1577 42 
+Q 1197 186 902 467 
+Q 608 749 445 1161 
+Q 282 1574 282 2118 
+Q 282 2656 448 3072 
+Q 614 3488 905 3773 
+Q 1197 4058 1577 4208 
+Q 1958 4358 2374 4358 
+Q 2803 4358 3180 4214 
+Q 3558 4070 3846 3788 
+Q 4134 3507 4300 3094 
+Q 4467 2682 4467 2144 
+Q 4467 1606 4304 1190 
+Q 4141 774 3846 486 
+Q 3552 198 3177 48 
+Q 2803 -102 2374 -102 
+z
+M 2374 294 
+Q 2675 294 2896 435 
+Q 3117 576 3261 825 
+Q 3405 1075 3472 1411 
+Q 3539 1747 3539 2131 
+Q 3539 2515 3472 2844 
+Q 3405 3174 3261 3427 
+Q 3117 3680 2896 3824 
+Q 2675 3968 2374 3968 
+Q 2080 3968 1856 3824 
+Q 1632 3680 1491 3430 
+Q 1350 3181 1280 2848 
+Q 1210 2515 1210 2131 
+Q 1210 1747 1280 1414 
+Q 1350 1082 1491 829 
+Q 1632 576 1856 435 
+Q 2080 294 2374 294 
+z
+" transform="scale(0.015625)"/>
+     <path id="sourceserif4Blog-600-11" d="M 224 0 
+L 224 378 
+L 1088 422 
+L 1414 422 
+L 2323 378 
+L 2323 0 
+L 224 0 
+z
+M 794 0 
+Q 800 326 800 652 
+Q 800 979 800 1305 
+Q 800 1632 800 1958 
+L 800 2298 
+Q 800 2624 800 2947 
+Q 800 3270 800 3600 
+Q 800 3930 794 4250 
+L 1683 4250 
+Q 1683 3930 1680 3603 
+Q 1677 3277 1677 2950 
+Q 1677 2624 1677 2298 
+L 1677 1869 
+Q 1677 1574 1677 1270 
+Q 1677 966 1680 646 
+Q 1683 326 1683 0 
+L 794 0 
+z
+M 1299 1638 
+L 1299 2010 
+L 1965 2010 
+Q 2342 2010 2572 2125 
+Q 2803 2240 2908 2454 
+Q 3014 2669 3014 2963 
+Q 3014 3424 2771 3648 
+Q 2528 3872 1990 3872 
+L 1350 3872 
+L 1350 4250 
+L 2048 4250 
+Q 2675 4250 3081 4096 
+Q 3488 3942 3689 3657 
+Q 3891 3373 3891 2976 
+Q 3891 2592 3692 2288 
+Q 3494 1984 3072 1811 
+Q 2650 1638 1971 1638 
+L 1299 1638 
+z
+M 224 3878 
+L 224 4250 
+L 1126 4250 
+L 1126 3827 
+L 1037 3827 
+L 224 3878 
+z
+" transform="scale(0.015625)"/>
+    </defs>
+    <use xlink:href="#sourceserif4Blog-600-4"/>
+    <use xlink:href="#sourceserif4Blog-600-2a" transform="translate(66.296875 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-33" transform="translate(123.59375 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-b2" transform="translate(179.296875 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-10" transform="translate(214.09375 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-11" transform="translate(286.390625 0)"/>
+    <use xlink:href="#sourceserif4Blog-600-5" transform="translate(349.296875 0)"/>
+   </g>
+  </g>
+  <g id="legend_1">
+   <g id="line2d_34">
+    <defs>
+     <path id="mb32c149262" d="M 0 4.5 
+C 1.193414 4.5 2.338109 4.025852 3.181981 3.181981 
+C 4.025852 2.338109 4.5 1.193414 4.5 0 
+C 4.5 -1.193414 4.025852 -2.338109 3.181981 -3.181981 
+C 2.338109 -4.025852 1.193414 -4.5 0 -4.5 
+C -1.193414 -4.5 -2.338109 -4.025852 -3.181981 -3.181981 
+C -4.025852 -2.338109 -4.5 -1.193414 -4.5 0 
+C -4.5 1.193414 -4.025852 2.338109 -3.181981 3.181981 
+C -2.338109 4.025852 -1.193414 4.5 0 4.5 
+z
+" style="stroke: #245b43; stroke-width: 1.6"/>
+    </defs>
+    <g>
+     <use xlink:href="#mb32c149262" x="245.61875" y="32.375" style="fill: #245b43; stroke: #245b43; stroke-width: 1.6"/>
+    </g>
+   </g>
+   <g id="text_23">
+    <!-- AIME25 -->
+    <g style="fill: #245b43" transform="translate(272.61875 39.375) scale(0.2 -0.2)">
+     <defs>
+      <path id="interBlog-400-2" d="M 163 0 
+L 1853 4656 
+L 2541 4656 
+L 4253 0 
+L 3628 0 
+L 2641 2763 
+Q 2550 3019 2429 3401 
+Q 2309 3784 2138 4378 
+L 2250 4378 
+Q 2081 3778 1957 3389 
+Q 1834 3000 1753 2763 
+L 794 0 
+L 163 0 
+z
+M 1013 1300 
+L 1013 1819 
+L 3403 1819 
+L 3403 1300 
+L 1013 1300 
+z
+" transform="scale(0.015625)"/>
+      <path id="interBlog-400-29" d="M 1156 4656 
+L 1156 0 
+L 563 0 
+L 563 4656 
+L 1156 4656 
+z
+" transform="scale(0.015625)"/>
+      <path id="interBlog-400-3a" d="M 563 0 
+L 563 4656 
+L 1406 4656 
+L 2553 1719 
+Q 2594 1616 2645 1461 
+Q 2697 1306 2755 1125 
+Q 2813 944 2866 764 
+Q 2919 584 2959 431 
+L 2828 431 
+Q 2872 575 2925 751 
+Q 2978 928 3036 1111 
+Q 3094 1294 3147 1453 
+Q 3200 1613 3241 1719 
+L 4372 4656 
+L 5219 4656 
+L 5219 0 
+L 4634 0 
+L 4634 2659 
+Q 4634 2803 4636 2987 
+Q 4638 3172 4642 3375 
+Q 4647 3578 4651 3787 
+Q 4656 3997 4659 4194 
+L 4709 4194 
+Q 4644 3978 4570 3754 
+Q 4497 3531 4426 3323 
+Q 4356 3116 4293 2944 
+Q 4231 2772 4188 2659 
+L 3147 0 
+L 2631 0 
+L 1575 2659 
+Q 1531 2769 1472 2936 
+Q 1413 3103 1342 3308 
+Q 1272 3513 1197 3739 
+Q 1122 3966 1044 4194 
+L 1100 4194 
+Q 1106 4019 1111 3816 
+Q 1116 3613 1119 3405 
+Q 1122 3197 1125 3005 
+Q 1128 2813 1128 2659 
+L 1128 0 
+L 563 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="interBlog-400-17" d="M 563 0 
+L 563 4656 
+L 3400 4656 
+L 3400 4131 
+L 1156 4131 
+L 1156 2613 
+L 3247 2613 
+L 3247 2088 
+L 1156 2088 
+L 1156 525 
+L 3428 525 
+L 3428 0 
+L 563 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="interBlog-400-107" d="M 1863 -63 
+Q 1453 -63 1128 98 
+Q 803 259 609 539 
+Q 416 819 400 1175 
+L 975 1175 
+Q 994 969 1116 806 
+Q 1238 644 1433 551 
+Q 1628 459 1863 459 
+Q 2144 459 2364 590 
+Q 2584 722 2709 953 
+Q 2834 1184 2834 1478 
+Q 2834 1778 2703 2015 
+Q 2572 2253 2345 2389 
+Q 2119 2525 1825 2525 
+Q 1609 2525 1387 2456 
+Q 1166 2388 1028 2281 
+L 472 2350 
+L 747 4656 
+L 3197 4656 
+L 3197 4134 
+L 1247 4134 
+L 1088 2775 
+L 1113 2775 
+Q 1256 2894 1475 2970 
+Q 1694 3047 1934 3047 
+Q 2253 3047 2523 2931 
+Q 2794 2816 2994 2605 
+Q 3194 2394 3305 2109 
+Q 3416 1825 3416 1488 
+Q 3416 1041 3214 691 
+Q 3013 341 2663 139 
+Q 2313 -63 1863 -63 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#interBlog-400-2"/>
+     <use xlink:href="#interBlog-400-29" transform="translate(69 0)"/>
+     <use xlink:href="#interBlog-400-3a" transform="translate(95.859375 0)"/>
+     <use xlink:href="#interBlog-400-17" transform="translate(186.1875 0)"/>
+     <use xlink:href="#interBlog-400-104" transform="translate(246.296875 0)"/>
+     <use xlink:href="#interBlog-400-107" transform="translate(307.28125 0)"/>
+    </g>
+   </g>
+   <g id="line2d_35">
+    <defs>
+     <path id="mef8cc52052" d="M 0 4.5 
+C 1.193414 4.5 2.338109 4.025852 3.181981 3.181981 
+C 4.025852 2.338109 4.5 1.193414 4.5 0 
+C 4.5 -1.193414 4.025852 -2.338109 3.181981 -3.181981 
+C 2.338109 -4.025852 1.193414 -4.5 0 -4.5 
+C -1.193414 -4.5 -2.338109 -4.025852 -3.181981 -3.181981 
+C -4.025852 -2.338109 -4.5 -1.193414 -4.5 0 
+C -4.5 1.193414 -4.025852 2.338109 -3.181981 3.181981 
+C -2.338109 4.025852 -1.193414 4.5 0 4.5 
+z
+" style="stroke: #975934; stroke-width: 1.6"/>
+    </defs>
+    <g>
+     <use xlink:href="#mef8cc52052" x="395.940625" y="32.375" style="fill: #faf9f2; stroke: #975934; stroke-width: 1.6"/>
+    </g>
+   </g>
+   <g id="text_24">
+    <!-- AIME26 -->
+    <g style="fill: #975934" transform="translate(422.940625 39.375) scale(0.2 -0.2)">
+     <defs>
+      <path id="interBlog-400-108" d="M 2019 -63 
+Q 1728 -63 1437 43 
+Q 1147 150 908 400 
+Q 669 650 525 1078 
+Q 381 1506 381 2150 
+Q 381 2766 498 3242 
+Q 616 3719 839 4048 
+Q 1063 4378 1378 4548 
+Q 1694 4719 2091 4719 
+Q 2481 4719 2790 4562 
+Q 3100 4406 3297 4128 
+Q 3494 3850 3550 3484 
+L 2969 3484 
+Q 2891 3788 2672 3991 
+Q 2453 4194 2091 4194 
+Q 1734 4194 1476 3984 
+Q 1219 3775 1081 3379 
+Q 944 2984 944 2425 
+L 981 2425 
+Q 1106 2619 1281 2758 
+Q 1456 2897 1672 2970 
+Q 1888 3044 2128 3044 
+Q 2528 3044 2859 2847 
+Q 3191 2650 3389 2301 
+Q 3588 1953 3588 1503 
+Q 3588 1069 3394 714 
+Q 3200 359 2847 148 
+Q 2494 -63 2019 -63 
+z
+M 2019 459 
+Q 2300 459 2525 600 
+Q 2750 741 2881 977 
+Q 3013 1213 3013 1503 
+Q 3013 1788 2886 2020 
+Q 2759 2253 2537 2390 
+Q 2316 2528 2034 2528 
+Q 1822 2528 1639 2445 
+Q 1456 2363 1318 2217 
+Q 1181 2072 1104 1886 
+Q 1028 1700 1028 1497 
+Q 1028 1222 1156 986 
+Q 1284 750 1509 604 
+Q 1734 459 2019 459 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#interBlog-400-2"/>
+     <use xlink:href="#interBlog-400-29" transform="translate(69 0)"/>
+     <use xlink:href="#interBlog-400-3a" transform="translate(95.859375 0)"/>
+     <use xlink:href="#interBlog-400-17" transform="translate(186.1875 0)"/>
+     <use xlink:href="#interBlog-400-104" transform="translate(246.296875 0)"/>
+     <use xlink:href="#interBlog-400-108" transform="translate(307.28125 0)"/>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p6caeb54361">
+   <rect x="232" y="50" width="285" height="314"/>
+  </clipPath>
+ </defs>
+</svg>

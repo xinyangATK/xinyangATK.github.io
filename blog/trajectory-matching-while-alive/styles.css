@@ -879,3 +879,22 @@ a[aria-disabled="true"]{cursor:default}
  .takeaway-motto{font-size:24px}
  .takeaway-motto em{font-size:31px}
 }
+
+/* Let tall survival sums set their own height instead of clipping limits. */
+.cox-composition>div{grid-template-rows:auto minmax(102px,auto)}
+.cox-composition .equation{padding-block:6px}
+@media(max-width:450px){.hero-equation{font-size:clamp(18px,5vw,21px);padding-inline:0}}
+
+/* The stage silhouettes form the arrow, with a paper-colored gap between them. */
+.cox-composition.cox-chevron-flow{grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);align-items:stretch;gap:8px;padding:0;background:none;border-radius:0}
+.cox-chevron-flow>div{border-radius:9px;align-content:center}
+.cox-chevron-flow>.risk-stage{padding:20px 42px 20px 24px;background:#d8e4d2;clip-path:polygon(0 0,calc(100% - 24px) 0,100% 50%,calc(100% - 24px) 100%,0 100%)}
+.cox-chevron-flow>.survival-stage{margin-left:-16px;padding:20px 24px 20px 46px;background:#eef2e9;clip-path:polygon(0 0,100% 0,100% 100%,0 100%,24px 50%)}
+@container story (max-width:600px){
+ .cox-composition.cox-chevron-flow{grid-template-columns:1fr;gap:8px}
+ .cox-chevron-flow>.risk-stage{padding:20px 18px 32px;clip-path:polygon(0 0,100% 0,100% calc(100% - 16px),50% 100%,0 calc(100% - 16px))}
+ .cox-chevron-flow>.survival-stage{margin-left:0;margin-top:-8px;padding:32px 18px 20px;clip-path:polygon(0 0,50% 16px,100% 0,100% 100%,0 100%)}
+}
+
+.hero-links .code-link{display:inline-flex;align-items:center;gap:8px;color:var(--forest);text-decoration:none}
+.hero-links .code-link:hover{text-decoration:underline;text-underline-offset:4px}

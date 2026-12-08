@@ -1,0 +1,23 @@
+/* The complete original illustration remains readable without JavaScript. */
+.life-curve-track { display: none; }
+.life-enhanced .life-curve-track { display: block; }
+.life-enhanced .direction-line::before {
+  content: "";
+  position: absolute;
+  inset: -0.5px 0;
+  background: #629274;
+  transform: scaleX(var(--life-progress, 1));
+  transform-origin: left;
+}
+.life-enhanced .diagram-break-row > span,
+.life-enhanced .life-break-mark { opacity: var(--life-break, 1); }
+.life-enhanced .life-break-guide { opacity: calc(.8 * var(--life-break, 1)); }
+@media (prefers-reduced-motion: reduce), print {
+  .life-curve-marker, .life-curve-track { display: none !important; }
+  .life-curve-reveal { clip-path: none !important; }
+  .life-tokens > rect { opacity: 1 !important; transform: none !important; }
+  .life-enhanced .diagram-break-row > span,
+  .life-enhanced .life-break-mark { opacity: 1 !important; }
+  .life-enhanced .life-break-guide { opacity: .8 !important; }
+  .life-enhanced .direction-line::before { transform: scaleX(1); }
+}

@@ -14,9 +14,8 @@
     for (let i = 0; i < count; i++) delta[i] = view.getFloat64(i * 8, true);
     const base = new Float64Array(count), risk = new Float64Array(count);
     let cachedP, cachedBeta;
-    const logFloor = Math.log(1e-9);
     function logSurvival(u, p) {
-      return Math.max(Math.log(-Math.expm1(p * Math.log(Math.max(1e-12, Math.min(1, u))))), logFloor);
+      return Math.log1p(-Math.pow(u, p));
     }
     function evaluate(beta, p) {
       if (!Number.isFinite(beta) || beta < 0 || beta > 8 || !Number.isFinite(p) || p < 1 || p > 8) throw new RangeError('Parameters outside the explorer range');
@@ -24,11 +23,13 @@
         let offset = 0;
         for (const length of lengths) {
           let previous = logSurvival(0, p);
-          for (let k = 0; k < length; k++) {
+          // Only k < L contributes to a token weight. Never evaluate S_0(L).
+          for (let k = 0; k < length - 1; k++) {
             const next = logSurvival((k + 1) / length, p);
             base[offset + k] = Math.max(0, previous - next);
             previous = next;
           }
+          base[offset + length - 1] = 0;
           offset += length;
         }
         cachedP = p;
@@ -47,8 +48,10 @@
           weights[k] = Math.exp(-hazard);
           baseline[k] = Math.exp(-baselineHazard);
           total += weights[k]; baselineTotal += baseline[k];
-          hazard += base[offset + k] * risk[offset + k];
-          baselineHazard += base[offset + k];
+          if (k < length - 1) {
+            hazard += base[offset + k] * risk[offset + k];
+            baselineHazard += base[offset + k];
+          }
         }
         for (let j = 0; j < grid.length; j++) {
           const position = grid[j] * length;

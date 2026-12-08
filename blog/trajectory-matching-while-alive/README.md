@@ -1,8 +1,15 @@
 # Trajectory Matching While Alive
 
 A self-contained English research blog. Open `index.html` directly, or serve this
-directory with any static web server. Fonts, math, data, figures, and the paper
+directory with any static web server. Fonts, math, data, and figures
 are bundled locally; no build step or external requests are required.
+
+The opening illustration plays a 3.6-second sequence each time it enters view,
+including after a page refresh. It has no playback controls. Tokens continue past
+a fixed hypothetical latent break while the survival curve is traced below.
+Reduced-motion preferences and printing show the complete static figure. The animation stops rendering
+while off screen or in a hidden tab. Its behavior is isolated in
+`lifetime-animation.js` and `lifetime-animation.css`.
 
 ## Page and design
 
@@ -20,8 +27,8 @@ The framework section, “A latent lifetime shapes training credit”, moves fro
 an unobserved matching boundary to a truncated objective, then makes exact
 averaging over that boundary the central turn. The opening illustration retains
 the general truncation identity. A separate sage panel in the framework applies
-it directly to a general per-token matching loss and shows the survival-weighted
-objective. The paper's KL choice is stated with the general matching loss. The final
+it to the paper’s token-level reverse KL, abbreviated as `D_t(theta)`, and shows
+the survival-weighted objective. The expanded derivation defines this abbreviation. The final
 credit card uses the brief label “For KL matching”, while token log ratio and
 stop-gradient details remain in the expandable notation. The section closes with the zero-hazard case
 before introducing Cox hazards.
@@ -214,11 +221,10 @@ of this directory.
 All three Paper links are disabled placeholders with no target. The published
 assets exclude the paper PDF. Add a public paper URL only when requested; do not
 copy local paper builds into the website. No arXiv identifier is invented.
-Code retains the previous “Coming soon” status: the paper's configured GitHub URL,
-`https://github.com/xinyangATK/opd_verl06`, returned public HTTP 404 during the
-original blog build. Replace the `.code-pending` span with a link when the code
-is publicly available. The LaTeX Blog URL remains blank until a public address
-has been chosen.
+The Code link points to `https://github.com/xinyangATK/TrajMatchingAlive`.
+Repository visibility is managed separately from this project page.
+The LaTeX Project link points to the published project page at
+`https://xinyangatk.github.io/blog/trajectory-matching-while-alive/`.
 
 ## Design references and font sources
 
@@ -252,4 +258,15 @@ The first two figures retain exact plotted vector coordinates from the source PD
 stored in `tmp/blog-v2/figure-vectors.json`. Their source hashes are checked before
 rendering, so a changed paper figure requires a fresh vector extraction.
 
-This revision is local only. Paper placeholders and the citation block are unchanged.
+Paper placeholders and the citation block remain unchanged.
+
+## Formula source of truth
+
+Blog formulas follow the active arXiv sources in `chapters/03background.tex` and
+`chapters/04method.tex`. In particular, `w_t = S(t-1 | y)` uses only hazards
+with `k < t`. For concise display, truncated sums use `t <= tau`, implicitly
+restricted to the realized tokens `1, ..., L`. The prefix-aligned
+prior is `B_t = S_0(t-1)`. The explorer computes only increments with `k < L`,
+using `log1p` and an exclusive cumulative sum, so it never evaluates the
+divergent endpoint at `L`. The opening curve remains a conceptual illustration,
+not a measured trajectory.

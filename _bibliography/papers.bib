@@ -48,6 +48,19 @@
   selected={true},
 }
 
+@article{Liu2026matchwhilealive,
+  title={Match While Alive: A Survival View of On-Policy Trajectory Distillation},
+  author={Liu, Xinyang and Wen, Tiansheng and Yang, Zhengyuan and Wang, Zhendong and Wang, Lijuan and Li, Pan and Zhou, Mingyuan},
+  journal={ArXiv 2612.12553},
+  year={2026},
+  preview={match-while-alive.svg},
+  abstract={On-policy distillation (OPD) brings teacher supervision to student-generated prefixes, but its continued availability does not ensure that it remains equally relevant along each trajectory. Our analysis reveals differences in teacher recoverability across trajectories, while vanilla OPD treats teacher matching as an uninterrupted process along every rollout. We therefore formulate on-policy trajectory distillation as a survival problem with a latent lifetime for teacher matching. Marginalizing over the latent alive state converts the truncated matching objective into a survival-weighted formulation. This connects trajectory-level credit assignment to hazard modeling, with vanilla OPD recovered as the zero-hazard case. This framework admits a simple realization (Cox-OPD) based on a Cox proportional hazards model that combines a baseline hazard over prefix depth with observable student-teacher deviation. The accumulated hazard defines a trajectory-specific survival profile, allowing prefix history to shape how matching credit evolves along the rollout. Empirically, these weights reflect variation in independently measured teacher recoverability, and experiments on mathematical reasoning and code generation show gains in both single- and multi-teacher settings. Across all six single-teacher pairs, this survival-based extension improves average performance over vanilla OPD by 1.43 points on average, with 4B students gaining 2.13 points on average across four math benchmarks and both teacher settings. Ablations further highlight how the survival formulation structures the trade-off between credit horizon and trajectory separation.},
+  arxiv={2612.12553},
+  code={https://github.com/xinyangATK/TrajMatchingAlive},
+  website={https://xinyangatk.github.io/blog/trajectory-matching-while-alive/},
+  selected={true},
+}
+
 @article{Hu2026disentangle,
   title={Disentangled Generative Graph Representation Learning},
   author={ Hu, Xinyue and Duan, Zhibin and Liu, Xinyang and Li, Yuxin and Chen, Bo and Zhou, Mingyuan},

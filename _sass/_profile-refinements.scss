@@ -56,7 +56,7 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--global-theme-c
 .profile-opportunities strong span { color: var(--profile-orange-text); }
 .about-section { margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--global-divider-color); }
 .about-section h2 { margin: 0 0 13px; color: var(--profile-orange-text); font-size: 1.1875rem; font-weight: 600; letter-spacing: -.03em; }
-.about-section--compact { display: grid; grid-template-columns: var(--profile-column) minmax(0,1fr); gap: var(--profile-gap); align-items: baseline; }
+.about-section--compact { display: grid; grid-template-columns: max-content minmax(0,1fr); gap: var(--profile-gap); align-items: baseline; }
 .about-section--compact h2 { margin: 0; }
 .section-title { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 17px; }
 .section-title-main { display: flex; flex: 1; flex-wrap: wrap; align-items: baseline; gap: 3px 14px; min-width: 0; }

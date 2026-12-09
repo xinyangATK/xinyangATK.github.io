@@ -63,7 +63,7 @@ comparison is omitted because its supporting panel is not displayed in the blog.
 - `assets/data/`: derived token deviations, rollout lengths, aggregate reference curves, and provenance.
 - `assets/math/`: KaTeX 0.18.9 styles and fonts, with its MIT license.
 - `assets/fonts/`: locally bundled fonts with their SIL Open Font Licenses.
-- Paper links remain disabled placeholders. No paper PDF is included in the blog or public website.
+- Paper links point to the public arXiv record. No paper PDF is included in the blog or public website.
 
 The opening SVG is a conceptual illustration of an unobserved lifetime, not a
 measured failure time. Figures 1a and 2c wrap within the article on larger screens
@@ -112,11 +112,9 @@ Its training trace illustrates a longer
 credit horizon with beta and p held fixed. The conclusion returns to the latent
 matching lifetime, with the evidence scoped to the evaluated Qwen3 settings.
 
-The final Citation section provides a selectable BibTeX entry using the full
-paper title from `common/title.tex`, the seven authors in `versions/authors.tex`,
-and the preprint year 2026. It uses `@misc` with a Preprint note. No arXiv
-identifier, DOI, or publication venue is inferred. Update the entry when the
-public paper identifier becomes available.
+The final Citation section provides a selectable BibTeX entry using the public
+arXiv title, the seven authors in `versions/authors.tex`, the preprint year 2026,
+and arXiv identifier `2612.12553` with primary class `cs.LG`.
 
 ## Real-data parameter comparison
 
@@ -218,9 +216,8 @@ of this directory.
 
 ## Links
 
-All three Paper links are disabled placeholders with no target. The published
-assets exclude the paper PDF. Add a public paper URL only when requested; do not
-copy local paper builds into the website. No arXiv identifier is invented.
+All three Paper links point to `https://arxiv.org/abs/2612.12553`. The published
+assets exclude the paper PDF; do not copy local paper builds into the website.
 The Code link points to `https://github.com/xinyangATK/TrajMatchingAlive`.
 Repository visibility is managed separately from this project page.
 The LaTeX Project link points to the published project page at
@@ -258,7 +255,7 @@ The first two figures retain exact plotted vector coordinates from the source PD
 stored in `tmp/blog-v2/figure-vectors.json`. Their source hashes are checked before
 rendering, so a changed paper figure requires a fresh vector extraction.
 
-Paper placeholders and the citation block remain unchanged.
+Paper links and the citation block follow the public arXiv record.
 
 ## Formula source of truth
 

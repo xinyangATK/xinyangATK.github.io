@@ -5,6 +5,8 @@
     url: https://yifeiwang77.com
   - firstname: ["Zhendong", "Z"]
     url: https://zhendong-wang.github.io
+  - firstname: ["Lijuan"]
+    url: https://www.microsoft.com/en-us/research/people/lijuanw/
   - firstname: ["Chengzhong"]
     url: https://aronwang02.github.io
 
@@ -49,6 +51,12 @@
 "Li":
   - firstname: ["Miaoge"]
     url: https://keepgoingjkg.github.io/about/
+  - firstname: ["Pan"]
+    url: https://sites.google.com/view/panli-purdue/home
+
+"Yang":
+  - firstname: ["Zhengyuan"]
+    url: https://zyang-ur.github.io/
 
 "Zeng":
   - firstname: ["Zequn"]

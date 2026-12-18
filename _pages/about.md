@@ -19,7 +19,7 @@ social: false
     <p class="profile-university">The University of Texas at Austin</p>
   </div>
   <div class="profile-contact">
-    <p class="profile-email"><a href="mailto:xinyangatk@gmail.com">xinyangATK [AT] gmail [dot] com</a></p>
+    <p class="profile-email">xinyangATK [AT] gmail [dot] com</p>
     <nav class="profile-links" aria-label="Academic and social profiles">
       <a class="profile-icon" href="https://scholar.google.com.hk/citations?user=0cB5kC0AAAAJ&hl=zh-CN" aria-label="Google Scholar" title="Google Scholar"><i class="ai ai-google-scholar" aria-hidden="true"></i></a>
       <a class="profile-icon" href="https://github.com/xinyangATK" aria-label="GitHub" title="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>

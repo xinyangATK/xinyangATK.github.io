@@ -85,7 +85,8 @@
     paper.scrollIntoView({ block: 'start' });
   }
 
-  selectTopic(0);
+  const topic = new URLSearchParams(window.location.search).get('topic');
+  selectTopic(Math.max(0, tabs.findIndex(tab => tab.id === 'tab-' + topic)));
   showView(byTopic);
   controls.hidden = false;
   window.addEventListener('load', openLinkedPaper);

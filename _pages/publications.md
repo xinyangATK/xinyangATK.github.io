@@ -3,6 +3,7 @@ layout: default
 permalink: /publications/
 title: Publications
 description: "* Equal contribution"
+meta_description: Explore Xinyang Liu's publications on trajectory matching and distillation, efficient AI systems, generative modeling, and representation learning.
 years: [2026, 2025, 2024, 2023]
 nav: true
 nav_order: 1

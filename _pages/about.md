@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-description: Xinyang Liu, PhD student in Statistics and Data Sciences at UT Austin. Research on efficient multimodal AI systems, representation learning, LLM post-training, and planning for AI agents.
+meta_description: Xinyang Liu, a PhD student in Statistics and Data Sciences at UT Austin, studies how to improve the performance and efficiency of multimodal AI systems.
 profile:
   align: left
   image: prof_pic-soft-light.jpg

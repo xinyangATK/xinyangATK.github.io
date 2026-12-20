@@ -1,0 +1,14 @@
+<svg class="topic-icon" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  {% case include.icon %}
+  {% when 'trajectories' %}
+  <path d="M2 6c9 0 7 12 16.5 12"/>
+  <path d="M2 18c9 0 7-12 16.5-12" stroke-dasharray="2 3"/>
+  <circle cx="20.3" cy="6" r="1.8"/><circle cx="20.3" cy="18" r="1.8"/>
+  {% when 'inference' %}
+  <path d="M7.5 3h7.7a2.1 2.1 0 0 1 2.1 2.65l-2.05 7.55a3.2 3.2 0 0 1-3.1 2.3H4.4a2.1 2.1 0 0 1-2.1-2.65l2.05-7.5A3.25 3.25 0 0 1 7.5 3Z"/>
+  <circle cx="15" cy="14.5" r="6.8"/>
+  {% when 'distribution' %}
+  <path d="M1 18C5.8 18 5.7 7.5 9 7.5S12.2 18 17 18" stroke-opacity=".65"/>
+  <path d="M7.5 18C12.4 18 12 4.5 15.2 4.5S18 18 23 18"/>
+  {% endcase %}
+</svg>

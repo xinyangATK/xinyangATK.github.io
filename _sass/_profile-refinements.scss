@@ -77,7 +77,101 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--global-theme-c
 .news-archive .news-list { margin-top: 14px; }
 
 .publications { margin-top: 0; }
-.publications h2.year { font-size: 1.0625rem; font-weight: 600; color: var(--profile-orange-text); margin: 23px 0 17px; padding-top: 12px; text-align: left; }
+.publication-index {
+  .post-header { display: flex; align-items: center; gap: 4px 16px; margin-bottom: 14px; }
+  .post-title { margin: 0; }
+  .post-description { margin: 5px 0 0; color: var(--global-text-color-light); }
+  button { border: 0; padding: 0; background: none; cursor: pointer; }
+  button:focus-visible, [role="tabpanel"]:focus-visible {
+    outline: 2px solid var(--global-theme-color);
+    outline-offset: 2px;
+  }
+  .publication-switch:not([hidden]) {
+    display: flex;
+    margin-left: auto;
+    padding: 3px;
+    border: 1px solid #e3d8dd;
+    border-radius: 9px;
+    background: #f9efed;
+  }
+  .publication-switch button {
+    padding: 5px 14px;
+    border-radius: 6px;
+    font: 600 .9375rem/1.4 "Source Sans 3", sans-serif;
+    color: var(--global-theme-color);
+    &:hover { background: #f2e4ed; }
+    &[aria-pressed="true"] { background: var(--global-theme-color); color: #fffaf7; }
+  }
+  .publication-topics {
+    display: grid;
+    grid-template-columns: 1fr .8fr 1.18fr;
+    margin-bottom: 18px;
+    border-bottom: 1px solid var(--global-divider-color);
+  }
+  [role="tab"] {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 5px 14px;
+    color: var(--global-text-color);
+    font: 600 1rem/1.35 var(--profile-heading-font);
+    letter-spacing: -.024em;
+    text-align: left;
+    &::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 -1px;
+      height: 3px;
+      border-radius: 2px;
+    }
+    &:hover { color: var(--global-theme-color); }
+    &:hover::after { background: #c8b3d7; }
+    &[aria-selected="true"] { color: var(--profile-orange-text); }
+    &[aria-selected="true"]::after { background: var(--profile-orange); }
+  }
+  .topic-icon { flex: none; color: var(--profile-orange-text); }
+  .topic-label { color: inherit; }
+  .topic-label sup {
+    top: -.5em;
+    margin-left: 5px;
+    font: 600 .75rem/1 "Source Sans 3", sans-serif;
+    color: var(--global-text-color-light);
+    letter-spacing: 0;
+  }
+  .publications h2 {
+    color: var(--profile-orange-text);
+    font: 600 1.0625rem/1.35 var(--profile-heading-font);
+    letter-spacing: -.02em;
+    margin: 0 0 12px;
+  }
+  .bibliography > li, .publications .row > [id] { scroll-margin-top: 76px; }
+  #by-year section { padding-top: 12px; border-top: 1px solid var(--global-divider-color); }
+  @media (max-width: 840px) {
+    [role="tab"] { flex-direction: column; gap: 6px; text-align: center; font-size: .9375rem; padding: 10px 2px 14px; }
+    .topic-icon { width: 24px; height: 24px; }
+    .topic-label { margin-block: auto; }
+  }
+  @media (max-width: 620px) {
+    .post-header { display: grid; grid-template-columns: 1fr auto; gap: 1px 8px; margin-bottom: 6px; }
+    .post-title { font-size: 1.65rem; }
+    .post-description { grid-column: 1; grid-row: 2; margin: 0; }
+    .publication-switch { grid-column: 2; grid-row: 1; }
+    .publication-switch button { padding: 6px 10px; font-size: .875rem; }
+    .publication-topics { grid-template-columns: 1fr .82fr 1.4fr; margin-bottom: 14px; }
+    [role="tab"] { padding: 9px 2px 11px; gap: 5px; font-size: clamp(.8125rem, 3.5vw, .9375rem); line-height: 1.28; }
+    .topic-label { text-wrap: balance; }
+    .topic-label br { display: none; }
+    .topic-label sup { font-size: .6875rem; margin-left: 3px; }
+  }
+  @media (max-width: 360px) {
+    .post-title { font-size: 1.45rem; }
+    .post-description { font-size: .8125rem; }
+    .publication-switch button { padding-inline: 7px; }
+    [role="tab"] { font-family: "Source Sans 3", sans-serif; letter-spacing: -.01em; }
+  }
+}
 .publications ol.bibliography > li { margin-bottom: 14px; padding: 14px; border: 1px solid #e5d3c4; border-radius: 12px; background: #faf0e7; }
 .publications ol.bibliography > li > .row { display: grid; grid-template-columns: 208px minmax(0,1fr); gap: 18px; margin: 0; align-items: center; }
 .publications ol.bibliography > li > .row > .col-sm-4,

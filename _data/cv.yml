@@ -21,7 +21,7 @@
       logo: /assets/img/logos/ut-austin-seal.png
       logo_layout: seal
       logo_alt: The University of Texas at Austin
-      year: 2025 – Present
+      year: Aug 2025 – Present
       description:
         - Advised by <strong><a href="https://mingyuanzhou.github.io/">Prof. Mingyuan Zhou</a></strong>
     - title: M.S. in Information and Telecommunication Engineering
@@ -31,7 +31,7 @@
       logo: /assets/img/logos/xidian.jpg
       logo_layout: seal
       logo_alt: Xidian University
-      year: 2021 – 2024
+      year: Sep 2021 – Jul 2024
       description:
         - Advised by <strong><a href="https://web.xidian.edu.cn/bchen/">Prof. Bo Chen</a></strong> 
     - title: B.S. in Electronic Information Engineering
@@ -41,7 +41,7 @@
       logo: /assets/img/logos/xidian.jpg
       logo_layout: seal
       logo_alt: Xidian University
-      year: 2017 – 2021
+      year: Sep 2017 – Jul 2021
 
 - title: Experience
   type: time_table
@@ -106,7 +106,17 @@
 - title: Professional Services
   type: list
   contents:
-    - <strong>Reviewer for</strong> NeurIPS and CVPR (2024), ICML (2024, 2025), ICLR and AISTATS (2025).
+    - <strong>Reviewer for</strong> NeurIPS (2024), ICML (2024–2026), CVPR (2024–2025), ICLR (2025), AISTATS (2025), and AAAI (2025).
+
+- title: Teaching Experience
+  type: time_table
+  contents:
+    - title: Elements of Statistics
+      year: Fall 2026
+    - title: Elements of Regression Analysis
+      year: Spring 2026
+    - title: Introduction to Probability and Statistics
+      year: Fall 2025
 
 - title: Hobbies
   type: list

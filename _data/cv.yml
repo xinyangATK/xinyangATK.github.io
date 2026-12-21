@@ -48,7 +48,7 @@
   layout: stacked
   contents:
     - title: Research Intern
-      institution: Microsoft AI · MAI Superintelligence
+      institution: Microsoft AI · <a href="https://microsoft.ai">MAI Superintelligence</a>
       logo: /assets/img/logos/microsoft_ai_logo.png.jpeg
       logo_alt: MAI Superintelligence
       year: Jun 2026 – Present

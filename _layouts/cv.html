@@ -3,10 +3,8 @@ layout: default
 ---
 <div class="post cv-page">
   <header class="post-header cv-header">
-    <div>
-      <h1 class="post-title">{{ page.title }}</h1>
-      <p class="post-description">{{ page.description }}</p>
-    </div>
+    <h1 class="post-title">{{ page.title }}</h1>
+    <p class="post-description">{{ page.description }}</p>
     {% if page.cv_pdf %}
     <a class="cv-download" href="{{ page.cv_pdf | prepend: '/assets/pdf/' | relative_url }}" target="_blank" rel="noopener noreferrer"><i class="far fa-file-pdf" aria-hidden="true"></i> View PDF</a>
     {% endif %}
@@ -18,6 +16,8 @@ layout: default
       <h2 id="cv-{{ entry.title | slugify }}">{{ entry.title }}</h2>
       <div class="cv-section-content">
         {% case entry.type %}
+        {% when 'research' %}
+        {% include research-interests.html %}
         {% when 'map' %}
         <dl class="cv-facts">
           {% for item in entry.contents %}
@@ -40,7 +40,7 @@ layout: default
               {% endif %}
               <div class="cv-entry-copy">
                 {% if item.title %}<h3>{{ item.title }}</h3>{% endif %}
-                {% if item.institution %}<p class="cv-institution">{{ item.institution }}</p>{% endif %}
+                {% if item.institution %}<p class="cv-institution{% if item.institution_id %} cv-institution--{{ item.institution_id | escape }}{% endif %}">{{ item.institution }}</p>{% endif %}
                 {% if item.description %}
                   {% if item.description.first %}
                   <ul class="cv-entry-details">{% for detail in item.description %}<li>{{ detail }}</li>{% endfor %}</ul>

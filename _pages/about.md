@@ -36,7 +36,7 @@ Howdy! I am a PhD student at The University of Texas at Austin <img class="bio-u
 </section>
 
 <div class="profile-research" markdown="1">
-My research aims to address real-world problems by building efficient AI systems capable of understanding, generating, and reasoning across diverse modalities. Through the **co-design of algorithms, learning environments, and inference systems**, I study how to improve model performance while reducing computational costs.
+{% include research-interests.html %}
 
 If you share similar research interests, feel free to reach out by email or [WeChat]({{ '/assets/img/wechat.jpg' | relative_url }}).
 </div>

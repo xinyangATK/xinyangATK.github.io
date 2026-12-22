@@ -1,9 +1,0 @@
-<div class="news">
-  {% assign dated_news = site.news | where_exp: 'item', 'item.date != nil' %}
-  {% if dated_news.size > 0 %}
-    {% include news-list.html limit=3 %}
-    {% if dated_news.size > 3 %}
-    <details class="news-archive"><summary>Earlier updates</summary>{% include news-list.html offset=3 %}</details>
-    {% endif %}
-  {% else %}<p>No news so far.</p>{% endif %}
-</div>

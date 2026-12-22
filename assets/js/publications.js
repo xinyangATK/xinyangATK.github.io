@@ -85,7 +85,9 @@
     paper.scrollIntoView({ block: 'start' });
   }
 
-  const topic = new URLSearchParams(window.location.search).get('topic');
+  const requestedTopic = new URLSearchParams(window.location.search).get('topic');
+  // Preserve links shared under the original topic name.
+  const topic = requestedTopic === 'trajectories' ? 'post-training' : requestedTopic;
   selectTopic(Math.max(0, tabs.findIndex(tab => tab.id === 'tab-' + topic)));
   showView(byTopic);
   controls.hidden = false;

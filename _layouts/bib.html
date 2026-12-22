@@ -194,7 +194,7 @@
               {%- if topic.papers[entry.key] %}
                 <a class="paper-topic" href="{{ '/publications/' | relative_url }}?topic={{ topic.icon }}">
                   {% include topic-icon.html icon=topic.icon %}
-                  <span>{{ topic.title | escape | replace: ' &amp; ', ' <br>&amp; ' }}</span>
+                  <span>{% include topic-label.html title=topic.title %}</span>
                 </a>
                 {%- break %}
               {%- endif %}

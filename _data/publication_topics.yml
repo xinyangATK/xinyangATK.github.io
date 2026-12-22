@@ -1,7 +1,7 @@
 # Citation key and publication month. Years come from papers.bib.
 # Within the same month, list newer preprints first.
-- title: Trajectory Matching & Distillation
-  icon: trajectories
+- title: Post-Training & Distillation
+  icon: post-training
   papers:
     Lin2026skipstop: 12
     Liu2026matchwhilealive: 12

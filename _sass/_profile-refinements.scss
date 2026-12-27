@@ -189,6 +189,84 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--global-theme-c
 .publications ol.bibliography li .publication-note strong { color: var(--profile-orange-text) !important; font-weight: 600; }
 .publications ol.bibliography li figure { margin: 0; width: 100%; max-width: 260px; }
 .publications ol.bibliography li img.preview { display: block; width: 100%; max-width: 100%; max-height: 124px; object-fit: contain; box-shadow: none !important; }
+.publications a.preview {
+  position: relative;
+  cursor: zoom-in;
+  .preview-hint {
+    position: absolute;
+    right: 5px;
+    top: 5px;
+    padding: 4px;
+    border-radius: 50%;
+    background: var(--global-bg-color);
+    box-shadow: 0 1px 5px rgba(50, 25, 9, .16);
+    pointer-events: none;
+  }
+  @media (hover: hover) {
+    &:not(:hover):not(:focus-visible) .preview-hint { opacity: 0; }
+  }
+}
+
+html:has(.paper-viewer[open]) { overflow: hidden; }
+.paper-viewer {
+  --figure-height: calc(100vh - 80px);
+  @supports (height: 100dvh) { --figure-height: calc(100dvh - 80px); }
+  max-width: calc(100vw - 24px);
+  max-height: none;
+  padding: 0;
+  border: 0;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 14px 60px rgba(25, 15, 12, .22);
+  &::backdrop { background: rgba(29, 23, 30, .74); }
+  &:not([open]) { display: none; }
+  form {
+    display: flex;
+    align-items: center;
+    padding: 4px 6px 4px 16px;
+    background: var(--global-bg-color);
+    border-bottom: 1px solid #eaded3;
+  }
+  #paper-viewer-title {
+    flex: 1;
+    width: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    font: 600 .9375rem/1.5 var(--profile-heading-font);
+    letter-spacing: -.02em;
+  }
+  button {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    color: var(--global-theme-color);
+    cursor: pointer;
+    &:hover { background: #f2e4ed; }
+  }
+  :focus-visible { outline: 2px solid var(--global-theme-color); outline-offset: -3px; }
+  .paper-viewport {
+    max-height: var(--figure-height);
+    overflow: auto;
+    overscroll-behavior: contain;
+  }
+  img {
+    display: block;
+    max-width: calc(100vw - 24px);
+    max-height: var(--figure-height);
+    cursor: zoom-in;
+  }
+  &.is-zoomed {
+    .plus { display: none; }
+    img { max-width: none; max-height: none; cursor: zoom-out; }
+  }
+}
+
 .publications ol.bibliography li .links { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin-top: 9px; }
 .paper-topic {
   display: inline-flex;

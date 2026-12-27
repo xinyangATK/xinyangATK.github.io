@@ -46,4 +46,5 @@ nav_order: 1
     </div>
   </article>
 </div>
+{% include paper-viewer.html %}
 <script src="{{ '/assets/js/publications.js' | relative_url }}"></script>

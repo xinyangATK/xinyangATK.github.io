@@ -13,18 +13,18 @@
     const list = panel.querySelector('ol');
     lists.set(list, []);
     for (const [key, month] of Object.entries(JSON.parse(panel.dataset.papers))) {
-      metadata.set(key, { list, month, position: metadata.size });
+      metadata.set(key, { list, month });
     }
   }
 
-  // Jekyll emits years newest first. Use the configured order for month ties.
+  // A stable sort keeps papers.bib order for same-month papers across topics.
   const keyOf = paper => paper.querySelector('.row > [id]').id;
-  const undated = { month: 0, position: 0 };
+  const undated = { month: 0 };
   for (const list of byYear.querySelectorAll('ol.bibliography')) {
     const papers = Array.from(list.children).sort((a, b) => {
       const left = metadata.get(keyOf(a)) || undated;
       const right = metadata.get(keyOf(b)) || undated;
-      return right.month - left.month || left.position - right.position;
+      return right.month - left.month;
     });
     lists.set(list, papers);
     for (const paper of papers) {

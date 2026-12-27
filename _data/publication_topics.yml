@@ -1,5 +1,5 @@
 # Citation key and publication month. Years come from papers.bib.
-# Within the same month, list newer preprints first.
+# Within a month, papers.bib lists newer preprints first across all topics.
 - title: Post-Training & Distillation
   icon: post-training
   papers:
@@ -9,6 +9,7 @@
 - title: Efficiency & System Co-Design
   icon: inference
   papers:
+    Lin2026s1skills: 12
     Huang2026blade: 11
     Lin2026s1arenamm: 11
     Wang2026loopseek: 11

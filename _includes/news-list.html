@@ -1,8 +1,0 @@
-{% assign updates = site.news | where_exp: 'item', 'item.date != nil' | sort: 'date' | reverse %}
-{% assign update_limit = include.limit | default: updates.size %}
-{% assign update_offset = include.offset | default: 0 %}
-<ol class="news-list">
-  {% for item in updates limit: update_limit offset: update_offset %}
-  <li><time datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: '%b %Y' }}</time><div class="news-copy">{% if item.summary %}{{ item.summary | markdownify }}{% else %}{{ item.content | markdownify | emojify }}{% endif %}</div></li>
-  {% endfor %}
-</ol>
